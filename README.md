@@ -1,4 +1,8 @@
-# SOF3091 – KIỂM THỬ NÂNG CAO CÙNG AI – README TỔNG HỢP LAB 1 ĐẾN LAB 7
+# SOF3091 – KIỂM THỬ NÂNG CAO CÙNG AI – README TỔNG HỢP LAB 1 ĐẾN LAB 8
+
+[![Lab8 - Chay test tu dong](https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091/actions/workflows/tests.yml/badge.svg)](https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091/actions/workflows/tests.yml)
+
+> **Dự án tổng kết (Lab 8):** framework kiểm thử tự động SauceDemo với C#, NUnit, Selenium, POM, 20 ca và CI GitHub Actions → [`Lab8/README.md`](Lab8/README.md)
 
 | | |
 |---|---|
@@ -6,12 +10,12 @@
 | **Mã sinh viên** | TB01913 |
 | **Nhóm** | 07 |
 | **Môn học** | SOF3091 – Kiểm thử nâng cao cùng AI |
-| **Ngày báo cáo** | Lab 1–6: 20/11/2026 · Lab 7: 23/11/2026 |
+| **Ngày báo cáo** | Lab 1–6: 20/11/2026 · Lab 7: 23/11/2026 · Lab 8: 27/11/2026 |
 | **Công nghệ chung** | C#, .NET, NUnit, Selenium WebDriver, Page Object Model |
 
 File này tổng hợp bảy bài Lab trong một nơi: mỗi Lab có mục tiêu, bảng tổng quan các phần của đề, nội dung từng phần, kết quả NUnit và minh chứng. Lab 7 có thêm README riêng (`Lab7/README.md`) với hướng dẫn chạy chi tiết.
 
-## Tổng quan bảy Lab
+## Tổng quan tám Lab
 
 | Lab | Chủ đề | Website | Kết quả NUnit (Run All) | Báo cáo |
 |---|---|---|---|---|
@@ -22,6 +26,7 @@ File này tổng hợp bảy bài Lab trong một nơi: mỗi Lab có mục tiê
 | [5](#lab5) | Config, DriverFactory, BaseTest, data-driven JSON | SauceDemo | 13 Passed | `Lab5/TestReport/` |
 | [6](#lab6) | Category, logging, HTML report, parallel test | SauceDemo | 15 Passed | `Lab6/TestReport/` |
 | [7](#lab7) | Dùng AI sinh ca kiểm thử, viết code POM, debug (checkout) | SauceDemo | 19 Passed (+ D01 Failed có chủ đích) | `Lab7/TestReport/` |
+| [8](Lab8/README.md) | Capstone: framework hoàn chỉnh, 20 ca, Git/PR, CI GitHub Actions, README | SauceDemo | *(điền sau 3 lượt chạy)* | `Lab8/TestReport/` |
 
 ## Cách đọc và cách chạy
 
