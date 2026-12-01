@@ -1,0 +1,21 @@
+# .NET build output
+**/bin/
+**/obj/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local test output (keep existing tracked evidence if already committed)
+TestResults/*.trx
+TestResults/*.html
+Logs/
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.*.local.json
