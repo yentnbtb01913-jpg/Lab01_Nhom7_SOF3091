@@ -1,0 +1,41 @@
+[INFO] Bắt đầu lượt chạy: 2026-11-27T20:55:55.3039301+07:00
+[2026-11-27 20:55:55.322 +07:00] [INFO] BẮT ĐẦU: ThanhToan_HuyOBuocThongTin_QuayVeGioHangGiuSanPham
+[2026-11-27 20:55:55.322 +07:00] [INFO] BẮT ĐẦU: DangNhap_01_standard_user
+[2026-11-27 20:55:55.322 +07:00] [INFO] BẮT ĐẦU: SanPham_HienThiDuVaHopLe
+[2026-11-27 20:55:55.322 +07:00] [INFO] BẮT ĐẦU: GioHang_Them1SanPham_SoTrenGioBang1
+[2026-11-27 20:56:05.223 +07:00] [INFO] OK (Passed): DangNhap_01_standard_user — 9.9s
+[2026-11-27 20:56:05.254 +07:00] [INFO] BẮT ĐẦU: DangNhap_02_locked_out_user
+[2026-11-27 20:56:05.286 +07:00] [INFO] OK (Passed): GioHang_Them1SanPham_SoTrenGioBang1 — 10.0s
+[2026-11-27 20:56:05.318 +07:00] [INFO] BẮT ĐẦU: GioHang_Them2SanPham_GioCoDung2SanPham
+[2026-11-27 20:56:05.660 +07:00] [INFO] OK (Passed): ThanhToan_HuyOBuocThongTin_QuayVeGioHangGiuSanPham — 10.3s
+[2026-11-27 20:56:05.692 +07:00] [INFO] BẮT ĐẦU: ThanhToan_TongKet_TongTienBangTamTinhCongThue
+[2026-11-27 20:56:06.858 +07:00] [INFO] OK (Passed): SanPham_HienThiDuVaHopLe — 11.5s
+[2026-11-27 20:56:06.860 +07:00] [INFO] BẮT ĐẦU: SapXep_01_GiaThapDenCao
+[2026-11-27 20:56:12.236 +07:00] [INFO] OK (Passed): GioHang_Them2SanPham_GioCoDung2SanPham — 6.9s
+[2026-11-27 20:56:12.238 +07:00] [INFO] BẮT ĐẦU: GioHang_XoaSanPham_GioTrongVaMatSoLuong
+[2026-11-27 20:56:12.465 +07:00] [INFO] OK (Passed): SapXep_01_GiaThapDenCao — 5.6s
+[2026-11-27 20:56:12.466 +07:00] [INFO] BẮT ĐẦU: SapXep_02_GiaCaoDenThap
+[2026-11-27 20:56:12.500 +07:00] [INFO] OK (Passed): ThanhToan_TongKet_TongTienBangTamTinhCongThue — 6.8s
+[2026-11-27 20:56:12.531 +07:00] [INFO] BẮT ĐẦU: ThanhToan_01_CaThuong_HopLe
+[2026-11-27 20:56:12.565 +07:00] [INFO] OK (Passed): DangNhap_02_locked_out_user — 7.3s
+[2026-11-27 20:56:12.566 +07:00] [INFO] BẮT ĐẦU: DangNhap_03_TrongUsername
+[2026-11-27 20:56:17.766 +07:00] [INFO] OK (Passed): GioHang_XoaSanPham_GioTrongVaMatSoLuong — 5.5s
+[2026-11-27 20:56:17.866 +07:00] [INFO] OK (Passed): SapXep_02_GiaCaoDenThap — 5.4s
+[2026-11-27 20:56:17.901 +07:00] [INFO] BẮT ĐẦU: SapXep_03_TenZDenA
+[2026-11-27 20:56:18.087 +07:00] [INFO] OK (Passed): DangNhap_03_TrongUsername — 5.5s
+[2026-11-27 20:56:18.088 +07:00] [INFO] BẮT ĐẦU: DangNhap_04_standard_user_TrongPassword
+[2026-11-27 20:56:18.318 +07:00] [INFO] OK (Passed): ThanhToan_01_CaThuong_HopLe — 5.8s
+[2026-11-27 20:56:18.319 +07:00] [INFO] BẮT ĐẦU: ThanhToan_02_CaLoi_DeTrongTen
+[2026-11-27 20:56:23.183 +07:00] [INFO] OK (Passed): DangNhap_04_standard_user_TrongPassword — 5.1s
+[2026-11-27 20:56:23.184 +07:00] [INFO] BẮT ĐẦU: DangNhap_05_khong_ton_tai
+[2026-11-27 20:56:23.485 +07:00] [INFO] OK (Passed): ThanhToan_02_CaLoi_DeTrongTen — 5.2s
+[2026-11-27 20:56:23.520 +07:00] [INFO] BẮT ĐẦU: ThanhToan_03_CaLoi_DeTrongHo
+[2026-11-27 20:56:23.832 +07:00] [INFO] OK (Passed): SapXep_03_TenZDenA — 5.9s
+[2026-11-27 20:56:26.647 +07:00] [INFO] OK (Passed): DangNhap_05_khong_ton_tai — 3.5s
+[2026-11-27 20:56:26.649 +07:00] [INFO] BẮT ĐẦU: DangXuat_QuayVeTrangDangNhap
+[2026-11-27 20:56:27.401 +07:00] [INFO] OK (Passed): ThanhToan_03_CaLoi_DeTrongHo — 3.9s
+[2026-11-27 20:56:27.402 +07:00] [INFO] BẮT ĐẦU: ThanhToan_04_CaLoi_DeTrongMaBuuChinh
+[2026-11-27 20:56:31.009 +07:00] [INFO] OK (Passed): DangXuat_QuayVeTrangDangNhap — 4.4s
+[2026-11-27 20:56:32.761 +07:00] [INFO] OK (Passed): ThanhToan_04_CaLoi_DeTrongMaBuuChinh — 5.4s
+[2026-11-27 20:56:32.763 +07:00] [INFO] BẮT ĐẦU: ThanhToan_05_CaBien_TiengVietVaKyTuDacBiet
+[2026-11-27 20:56:37.111 +07:00] [INFO] OK (Passed): ThanhToan_05_CaBien_TiengVietVaKyTuDacBiet — 4.3s

@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/TaiLieu/">
+    <File Path="README.md" />
+    <File Path="DeBai.pdf" />
+    <File Path="HuongDan_Git_CI.md" />
+    <File Path="ci.runsettings" />
+  </Folder>
+  <Folder Name="/TaiLieuAI/">
+    <File Path="TaiLieuAI/AI_Bai7_PromptVaBangGiuBo.md" />
+    <File Path="TaiLieuAI/ThamDinhAI_Lab8.md" />
+  </Folder>
+  <Folder Name="/TieuChiTest/">
+    <File Path="TieuChiTest/PhanA/TieuChi_A_Lab8.md" />
+    <File Path="TieuChiTest/PhanB/TieuChi_B_Lab8.md" />
+    <File Path="TieuChiTest/PhanC/TieuChi_C_Lab8.md" />
+    <File Path="TieuChiTest/PhanD/TieuChi_D_Lab8.md" />
+    <File Path="TieuChiTest/PhanE/TieuChi_E_Lab8.md" />
+  </Folder>
+  <Project Path="FirstTests/FirstTests.csproj" />
+</Solution>
