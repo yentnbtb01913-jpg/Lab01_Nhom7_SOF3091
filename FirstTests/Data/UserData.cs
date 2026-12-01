@@ -1,6 +1,6 @@
 namespace FirstTests.Data;
 
-/// <summary>Ánh xạ với users.json. Tên thuộc tính PHẢI khớp khóa JSON (phân biệt hoa/thường!).</summary>
+// Ánh xạ với users.json. Tên thuộc tính PHẢI khớp khóa JSON.
 public class UserData
 {
     public string Username  { get; set; } = "";

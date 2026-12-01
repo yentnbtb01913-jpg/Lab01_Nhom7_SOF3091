@@ -1,0 +1,50 @@
+[
+  {
+    "Match": "LoginTests.DangNhap_",
+    "FileName": "B1_LAB8_DangNhap",
+    "Part": "PhanB",
+    "Steps": "Mở trang, nhập Username/Password lấy từ Data/users.json, bấm Login.",
+    "Expected": "Tài khoản đúng vào trang Products; ca lỗi hiện đúng chuỗi ThongBaoLoi trong users.json.",
+    "Precondition": "Browser, URL đọc từ Config/appsettings.json."
+  },
+  {
+    "Match": "LoginTests.DangXuat_",
+    "FileName": "B2_LAB8_DangXuat",
+    "Part": "PhanB",
+    "Steps": "Đăng nhập tài khoản chuẩn, mở menu, bấm Logout.",
+    "Expected": "Quay về trang đăng nhập (có nút Login).",
+    "Precondition": "Tài khoản chuẩn lấy từ Data/test_data.json."
+  },
+  {
+    "Match": "InventoryTests.SanPham_",
+    "FileName": "B3_LAB8_SanPham",
+    "Part": "PhanB",
+    "Steps": "Đăng nhập, đọc danh sách tên và giá sản phẩm.",
+    "Expected": "Đúng 6 sản phẩm, tên không rỗng, giá > 0, có Sauce Labs Backpack.",
+    "Precondition": "Tài khoản chuẩn lấy từ Data/test_data.json."
+  },
+  {
+    "Match": "InventoryTests.SapXep_",
+    "FileName": "B4_LAB8_SapXep",
+    "Part": "PhanB",
+    "Steps": "Đăng nhập, chọn kiểu sắp xếp lấy từ Data/sort_cases.json, đọc danh sách.",
+    "Expected": "Danh sách thật sự tăng/giảm dần (Is.Ordered), không chỉ đếm số lượng.",
+    "Precondition": "Tài khoản chuẩn lấy từ Data/test_data.json."
+  },
+  {
+    "Match": "CartTests.",
+    "FileName": "B5_LAB8_GioHang",
+    "Part": "PhanB",
+    "Steps": "Đăng nhập, thêm/xóa sản phẩm, mở giỏ hàng.",
+    "Expected": "Số trên giỏ và tên sản phẩm trong giỏ đúng với thao tác.",
+    "Precondition": "Sản phẩm lấy từ Data/test_data.json."
+  },
+  {
+    "Match": "CheckoutTests.",
+    "FileName": "B6_LAB8_ThanhToan",
+    "Part": "PhanB",
+    "Steps": "Đăng nhập, thêm sản phẩm, Checkout, nhập thông tin từ Data/checkout_cases.json / test_data.json.",
+    "Expected": "Ca hợp lệ: Thank you for your order!; ca thiếu trường: đúng thông báo lỗi; Total = Item total + Tax; Cancel quay về giỏ.",
+    "Precondition": "Dữ liệu từ Data/checkout_cases.json và Data/test_data.json."
+  }
+]

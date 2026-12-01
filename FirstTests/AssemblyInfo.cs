@@ -1,6 +1,8 @@
+﻿
 using NUnit.Framework;
 
-// Cho các CLASS test chạy song song với nhau
+// Cho phép các class test chạy song song.
 [assembly: Parallelizable(ParallelScope.Fixtures)]
-// Số luồng tối đa chạy cùng lúc (thường = số nhân CPU)
+
+// Giới hạn tối đa 4 luồng chạy đồng thời.
 [assembly: LevelOfParallelism(4)]

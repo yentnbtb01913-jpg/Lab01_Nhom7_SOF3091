@@ -1,0 +1,23 @@
+[
+  {
+    "TenCa": "GiaThapDenCao",
+    "GiaTri": "lohi",
+    "TieuChi": "Gia",
+    "TangDan": true,
+    "GhiChu": "Price (low to high): giá phải tăng dần"
+  },
+  {
+    "TenCa": "GiaCaoDenThap",
+    "GiaTri": "hilo",
+    "TieuChi": "Gia",
+    "TangDan": false,
+    "GhiChu": "Price (high to low): giá phải giảm dần"
+  },
+  {
+    "TenCa": "TenZDenA",
+    "GiaTri": "za",
+    "TieuChi": "Ten",
+    "TangDan": false,
+    "GhiChu": "Name (Z to A): tên phải giảm dần theo bảng chữ cái"
+  }
+]
