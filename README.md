@@ -13,7 +13,7 @@
 | **Ngày báo cáo** | Lab 1–6: 20/11/2026 · Lab 7: 23/11/2026 · Lab 8: 27/11/2026 |
 | **Công nghệ chung** | C#, .NET, NUnit, Selenium WebDriver, Page Object Model |
 
-File này tổng hợp bảy bài Lab trong một nơi: mỗi Lab có mục tiêu, bảng tổng quan các phần của đề, nội dung từng phần, kết quả NUnit và minh chứng. Lab 7 có thêm README riêng (`Lab7/README.md`) với hướng dẫn chạy chi tiết.
+File này tổng hợp tám bài Lab trong một nơi: mỗi Lab có mục tiêu, bảng tổng quan các phần của đề, nội dung từng phần, kết quả NUnit và minh chứng. Lab 7 và Lab 8 có thêm README riêng (`Lab7/README.md`, `Lab8/README.md`) với hướng dẫn chạy chi tiết.
 
 ## Tổng quan tám Lab
 
@@ -26,13 +26,13 @@ File này tổng hợp bảy bài Lab trong một nơi: mỗi Lab có mục tiê
 | [5](#lab5) | Config, DriverFactory, BaseTest, data-driven JSON | SauceDemo | 13 Passed | `Lab5/TestReport/` |
 | [6](#lab6) | Category, logging, HTML report, parallel test | SauceDemo | 15 Passed | `Lab6/TestReport/` |
 | [7](#lab7) | Dùng AI sinh ca kiểm thử, viết code POM, debug (checkout) | SauceDemo | 19 Passed (+ D01 Failed có chủ đích) | `Lab7/TestReport/` |
-| [8](Lab8/README.md) | Capstone: framework hoàn chỉnh, 20 ca, Git/PR, CI GitHub Actions, README | SauceDemo | *(điền sau 3 lượt chạy)* | `Lab8/TestReport/` |
+| [8](Lab8/README.md) | Capstone: framework hoàn chỉnh, 20 ca, Git/PR, CI GitHub Actions, README | SauceDemo | 20 Passed × 3 lượt liên tiếp; CI GitHub Actions xanh | `Lab8/TestReport/` |
 
 ## Cách đọc và cách chạy
 
-- **Mỗi Lab là một thư mục độc lập** (`Lab1/` … `Lab7/`) có solution `LabN.slnx`, thư mục `FirstTests/` (mã nguồn), `screenshots/` (ảnh), `TestReport/` (báo cáo). Các đường dẫn ảnh và báo cáo trong README này đã ghi kèm tên thư mục Lab; nếu đặt README ở nơi khác thì cần bỏ hoặc đổi tiền tố `LabN/`.
+- **Mỗi Lab là một thư mục độc lập** (`Lab1/` … `Lab8/`) có solution `LabN.slnx`, thư mục `FirstTests/` (mã nguồn), `screenshots/` (ảnh), `TestReport/` (báo cáo). Các đường dẫn ảnh và báo cáo trong README này đã ghi kèm tên thư mục Lab; nếu đặt README ở nơi khác thì cần bỏ hoặc đổi tiền tố `LabN/`.
 - **Chạy một Lab:** mở `LabN.slnx` bằng Visual Studio → Test Explorer → Run All; hoặc tại thư mục Lab chạy `dotnet build` rồi `dotnet test`.
-- **Báo cáo:** sau mỗi lượt Run, NUnit xuất `TestReport.pdf/.xlsx` (Lab 6–7 có thêm `.html`). Con số "Kết quả NUnit" là số ca được thực thi trong lượt báo cáo đó, không tự chứng minh đã hoàn thành mọi yêu cầu nộp minh chứng của đề.
+- **Báo cáo:** sau mỗi lượt Run, NUnit xuất `TestReport.pdf/.xlsx` (Lab 6–8 có thêm `.html`). Con số "Kết quả NUnit" là số ca được thực thi trong lượt báo cáo đó, không tự chứng minh đã hoàn thành mọi yêu cầu nộp minh chứng của đề.
 - **Ca `[Explicit]`** (cố ý Failed để minh họa) không chạy khi Run All; phải chọn riêng trong Test Explorer.
 
 ## Tiến trình kiến thức qua các Lab
@@ -44,6 +44,7 @@ File này tổng hợp bảy bài Lab trong một nơi: mỗi Lab có mục tiê
 5. **Lab 5** – tầng cấu hình, DriverFactory, BaseTest, kiểm thử theo dữ liệu JSON.
 6. **Lab 6** – Category, logging, báo cáo HTML, chạy song song.
 7. **Lab 7** – dùng AI trong cả quy trình: sinh ca, thẩm định, viết code, debug, bắt lỗi của AI.
+8. **Lab 8** – gộp tất cả thành một framework hoàn chỉnh, làm việc theo nhánh và Pull Request, CI GitHub Actions, README và profile.
 
 
 <a id="lab1"></a>
@@ -1051,6 +1052,36 @@ docs: cap nhat prompt va tham dinh AI phan A-E
 ```
 
 
+<a id="lab8"></a>
+
+## LAB 08 – GITHUB NÂNG CAO, CI/CD VÀ DỰ ÁN TỔNG KẾT
+
+**Mục tiêu:** Đóng gói kiến thức Lab 1–7 thành một framework kiểm thử tự động hoàn chỉnh, chạy ổn định, tự kiểm tra bằng GitHub Actions và trình bày được trên GitHub.
+
+| | |
+|---|---|
+| Thư mục | `Lab8/` (xem thêm [`Lab8/README.md`](Lab8/README.md)) |
+| Website | https://www.saucedemo.com/ |
+| Workflow CI | [`.github/workflows/tests.yml`](.github/workflows/tests.yml) – chạy khi push / pull request vào `master` |
+| Kết quả | 20 ca × 3 lượt liên tiếp đều Passed (`TestReport`, `TestReport1`, `TestReport2`); CI trên `master` xanh |
+
+| Phần | Yêu cầu đề | Trọng số | Bài làm |
+|---|---|---:|---|
+| A | Framework: POM, BaseTest/BasePage, config & data tách file, chạy song song, không Thread.Sleep | 25% | `Lab8/FirstTests/` – 6 thư mục Config, Core, Data, Pages, Tests, Utilities; `Parallelizable(Fixtures)` 4 luồng |
+| B | 15–20 ca chất lượng, 3 lần liên tiếp đều xanh, logging + báo cáo, phần AI Bài 7 | 20% | 20 ca (Login 6 · Inventory 4 · Cart 3 · Checkout 7); `NhatKy_*.log`; TestReport HTML/XLSX/PDF; `Lab8/TaiLieuAI/` |
+| C | ≥ 1 nhánh tính năng + 1 PR đã merge, Conventional Commits, master luôn chạy được | 20% | PR [#11](https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091/pull/11) `feat/lab8-framework` (5 commit chore/feat/test/test/docs) |
+| D | Workflow push/PR, đang xanh, minh chứng ĐỎ → XANH, badge | 20% | PR [#12](https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091/pull/12) thêm CI + badge; PR [#13](https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091/pull/13) cố ý sai ca `locked_out_user` → CI đỏ → sửa → xanh |
+| E | README đủ mục, chạy được trên thư mục trống, profile, không lộ token | 15% | `Lab8/README.md`; ảnh minh chứng trong `Lab8/screenshots/minhchung/` |
+
+**Chạy nhanh:**
+
+```powershell
+git clone https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091.git
+cd Lab01_Nhom7_SOF3091/Lab8
+dotnet restore Lab8.slnx
+dotnet test Lab8.slnx
+```
+
 ---
 
 ## Phụ lục – Minh chứng còn cần bổ sung theo từng Lab
@@ -1066,3 +1097,4 @@ docs: cap nhat prompt va tham dinh AI phan A-E
 | 5 | Cặp ảnh Chrome / Firefox khi đổi `Browser` trong JSON; ảnh Test Explorer trước và sau khi thêm 1 bộ dữ liệu; chỉ chụp khi Failed |
 | 6 | Ảnh lệnh lọc `Category=Smoke`, `Category!=Slow`; `.trx` và ảnh TRX → HTML; log có dòng `[ERROR]` (chạy ca `[Explicit]`); số đo thời gian tuần tự so với song song |
 | 7 | Ảnh C08 (terminal), ảnh C09 (AI sinh code); link GitHub public |
+| 8 | Ảnh chụp tay GitHub (PR, Actions, badge, profile) – xem `Lab8/HuongDan_Git_CI.md` và `Lab8/MinhChung_Lab8_TB01913.docx` |

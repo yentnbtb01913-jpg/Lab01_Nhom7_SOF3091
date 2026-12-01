@@ -11,7 +11,7 @@
 | **Nhóm** | 07 |
 | **Môn học** | SOF3091 – Kiểm thử nâng cao cùng AI (.NET) |
 | **Website kiểm thử** | https://www.saucedemo.com/ (trang demo công khai, được phép kiểm thử) |
-| **Kết quả 3 lần chạy liên tiếp** | *(điền sau khi chạy: ví dụ 20/20 Passed × 3 lượt)* |
+| **Kết quả 3 lần chạy liên tiếp** | 20/20 Passed × 3 lượt (27/11 20:55 · 01/12 08:42 · 01/12 21:02); CI GitHub Actions: 20/20 Passed |
 
 ## Mục lục
 1. [Công nghệ](#cong-nghe)
@@ -176,11 +176,11 @@ File `.github/workflows/tests.yml` (ở **gốc repo**, vì GitHub chỉ đọc 
 
 | Báo cáo test | CI xanh |
 |---|---|
-| ![Báo cáo test](screenshots/minhchung/B01_BaoCao_Lan1.png) | ![Workflow xanh](screenshots/minhchung/D01_Workflow_Xanh.png) |
+| ![Báo cáo test](screenshots/minhchung/B01_BaoCao_Lan1.png) | ![Workflow xanh](screenshots/minhchung/D04_Workflow_Xanh.png) |
 
 | CI đỏ (cố ý) | Pull Request |
 |---|---|
-| ![Workflow đỏ](screenshots/minhchung/D02_Workflow_Do.png) | ![Pull Request](screenshots/minhchung/C01_PullRequest_FilesChanged.png) |
+| ![Workflow đỏ](screenshots/minhchung/D07_Workflow_Do.png) | ![Pull Request](screenshots/minhchung/C05_PR_FilesChanged.png) |
 
 Danh sách đầy đủ ảnh cần có: `HuongDan_Git_CI.md`, mục cuối.
 
@@ -190,10 +190,10 @@ Danh sách đầy đủ ảnh cần có: `HuongDan_Git_CI.md`, mục cuối.
 
 | Phần | Yêu cầu | Trọng số | Ở đâu trong repo | Trạng thái |
 |---|---|---:|---|---|
-| A | POM, BaseTest/BasePage, config & data tách file, song song, 0 Thread.Sleep | 25% | `FirstTests/`, `AssemblyInfo.cs` | Code xong; chờ build/chạy |
-| B | 15–20 ca, 3 lần xanh, log + báo cáo, phần AI Bài 7 | 20% | `Tests/`, `TestReport/`, `TaiLieuAI/` | 20 ca; chờ 3 lượt chạy |
-| C | ≥ 1 nhánh tính năng + 1 PR đã merge, Conventional Commits | 20% | lịch sử repo | Chờ thực hiện |
-| D | Workflow push/PR, đang XANH, minh chứng ĐỎ→XANH, badge | 20% | `.github/workflows/tests.yml` | Workflow xong; chờ chạy |
-| E | README đủ mục, chạy được từ thư mục trống, profile, không lộ token | 15% | README này | Chờ ảnh + profile |
+| A | POM, BaseTest/BasePage, config & data tách file, song song, 0 Thread.Sleep | 25% | `FirstTests/`, `AssemblyInfo.cs` | ✅ Build và chạy được |
+| B | 15–20 ca, 3 lần xanh, log + báo cáo, phần AI Bài 7 | 20% | `Tests/`, `TestReport/`, `TaiLieuAI/` | ✅ 20 ca, 3 lượt 20/20 Passed |
+| C | ≥ 1 nhánh tính năng + 1 PR đã merge, Conventional Commits | 20% | lịch sử repo, PR [#11](https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091/pull/11) | ✅ Nhánh `feat/lab8-framework`, PR #11 đã merge |
+| D | Workflow push/PR, đang XANH, minh chứng ĐỎ→XANH, badge | 20% | `.github/workflows/tests.yml`, PR [#12](https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091/pull/12), [#13](https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091/pull/13) | ✅ CI xanh; PR #13 đỏ → sửa → xanh; badge passing |
+| E | README đủ mục, chạy được từ thư mục trống, profile, không lộ token | 15% | README này | Đang hoàn thiện: chạy thử thư mục trống, profile, rà token |
 
 > Tài khoản `standard_user / secret_sauce` là tài khoản demo **công khai** do SauceDemo in sẵn trên trang đăng nhập, không phải mật khẩu thật. Repo không chứa token hay khóa API.
