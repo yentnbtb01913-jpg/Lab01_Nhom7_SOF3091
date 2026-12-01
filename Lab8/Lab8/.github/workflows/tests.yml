@@ -1,0 +1,54 @@
+# CI Lab 8 — tự chạy toàn bộ test mỗi khi push hoặc mở Pull Request vào nhánh chính.
+# Repo này dùng nhánh chính tên "master" (đề ghi "main") nên khai báo cả hai.
+name: Lab8 - Chay test tu dong
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+    branches: [master, main]
+  workflow_dispatch:        # cho phép bấm chạy tay trong tab Actions
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: Lab8
+    steps:
+      - name: Lay ma nguon
+        uses: actions/checkout@v4
+
+      - name: Cai .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Khoi phuc goi NuGet
+        run: dotnet restore Lab8.slnx
+
+      - name: Build
+        run: dotnet build Lab8.slnx --no-restore
+
+      - name: Chay test (headless, 2 luong song song)
+        run: >
+          dotnet test Lab8.slnx --no-build
+          --settings ci.runsettings
+          --logger "trx;LogFileName=ketqua.trx"
+          --logger "console;verbosity=normal"
+          --results-directory ./ketqua
+
+      - name: Tai ket qua len (ca khi test ROT)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ket-qua-test-lab8
+          path: |
+            Lab8/ketqua
+            Lab8/TestReport
+            Lab8/screenshots/*.png
+          if-no-files-found: warn
