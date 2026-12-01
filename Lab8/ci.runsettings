@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dùng trên GitHub Actions: máy ảo ít CPU nên chỉ chạy 2 Chrome song song cùng lúc
+     (máy cá nhân vẫn dùng LevelOfParallelism(4) trong AssemblyInfo.cs). -->
+<RunSettings>
+  <NUnit>
+    <NumberOfTestWorkers>2</NumberOfTestWorkers>
+  </NUnit>
+</RunSettings>
