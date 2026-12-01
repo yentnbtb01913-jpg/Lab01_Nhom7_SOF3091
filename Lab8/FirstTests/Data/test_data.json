@@ -1,0 +1,17 @@
+{
+  "TaiKhoanChuan": {
+    "Username": "standard_user",
+    "Password": "secret_sauce"
+  },
+  "SanPham": [
+    { "Ma": "sauce-labs-backpack",   "Ten": "Sauce Labs Backpack" },
+    { "Ma": "sauce-labs-bike-light", "Ten": "Sauce Labs Bike Light" }
+  ],
+  "KhachHang": {
+    "Ten": "John",
+    "Ho": "Doe",
+    "MaBuuChinh": "10000"
+  },
+  "SoSanPhamTrenTrang": 6,
+  "ThongBaoHoanTat": "Thank you for your order!"
+}
