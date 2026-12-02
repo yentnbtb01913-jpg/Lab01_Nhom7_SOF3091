@@ -1,6 +1,7 @@
-# CI Lab 8 — tự chạy toàn bộ test mỗi khi push hoặc mở Pull Request vào nhánh chính.
+# CI — tự chạy toàn bộ test mỗi khi push hoặc mở Pull Request vào nhánh chính.
 # Repo này dùng nhánh chính tên "master" (đề ghi "main") nên khai báo cả hai.
-name: Lab8 - Chay test tu dong
+# Job "test": Lab 8.  Job "asm02": Assignment ASM02_TB01913 (Y9).
+name: CI - Lab8 va ASM02 - Chay test tu dong
 
 on:
   push:
@@ -14,6 +15,7 @@ permissions:
 
 jobs:
   test:
+    name: Lab8
     runs-on: ubuntu-latest
     timeout-minutes: 30
     defaults:
@@ -51,4 +53,47 @@ jobs:
             Lab8/ketqua
             Lab8/TestReport
             Lab8/screenshots/*.png
+          if-no-files-found: warn
+
+  asm02:
+    name: ASM02_TB01913
+    runs-on: ubuntu-latest          # máy ảo sạch, có sẵn Google Chrome
+    timeout-minutes: 30
+    env:
+      TEST_Headless: "true"         # ghi đè Headless trong appsettings.json (ConfigReader đọc biến TEST_*)
+    defaults:
+      run:
+        working-directory: ASM02_TB01913
+    steps:
+      - name: Lay ma nguon
+        uses: actions/checkout@v4
+
+      - name: Cai .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Khoi phuc goi NuGet
+        run: dotnet restore ASM02.slnx
+
+      - name: Build
+        run: dotnet build ASM02.slnx --no-restore
+
+      - name: Chay test (Chrome headless 1920x1080, 2 luong song song)
+        run: >
+          dotnet test ASM02.slnx --no-build
+          --settings ci.runsettings
+          --logger "trx;LogFileName=ketqua-asm02.trx"
+          --logger "console;verbosity=normal"
+          --results-directory ./ketqua
+
+      - name: Tai ket qua len (ca khi test ROT)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ket-qua-test-asm02
+          path: |
+            ASM02_TB01913/ketqua
+            ASM02_TB01913/TestReport
+            ASM02_TB01913/screenshots/*.png
           if-no-files-found: warn
