@@ -1,0 +1,6 @@
+[
+  { "TenCa": "01_TenAZ",         "Loai": "Thường", "GiaTri": "az",   "Nhan": "Name (A to Z)",       "ChonTruoc": "za",   "TieuChi": "Ten", "TangDan": true,  "DauTien": "Sauce Labs Backpack",              "CuoiCung": "Test.allTheThings() T-Shirt (Red)" },
+  { "TenCa": "02_TenZA",         "Loai": "Thường", "GiaTri": "za",   "Nhan": "Name (Z to A)",       "ChonTruoc": "az",   "TieuChi": "Ten", "TangDan": false, "DauTien": "Test.allTheThings() T-Shirt (Red)", "CuoiCung": "Sauce Labs Backpack" },
+  { "TenCa": "03_GiaThapDenCao", "Loai": "Biên",   "GiaTri": "lohi", "Nhan": "Price (low to high)", "ChonTruoc": "hilo", "TieuChi": "Gia", "TangDan": true,  "DauTien": "Sauce Labs Onesie",                "CuoiCung": "Sauce Labs Fleece Jacket" },
+  { "TenCa": "04_GiaCaoDenThap", "Loai": "Biên",   "GiaTri": "hilo", "Nhan": "Price (high to low)", "ChonTruoc": "lohi", "TieuChi": "Gia", "TangDan": false, "DauTien": "Sauce Labs Fleece Jacket",         "CuoiCung": "Sauce Labs Onesie" }
+]

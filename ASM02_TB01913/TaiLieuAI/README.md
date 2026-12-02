@@ -2,10 +2,12 @@
 
 Thư mục này lưu bằng chứng phần **Y7 – Khai thác AI có kiểm soát** (AI soạn, người duyệt):
 
-| File (sẽ thêm ở Y7) | Nội dung |
+| File | Nội dung |
 |---|---|
-| `Y7_PromptVaBangChonLoc.md` | Prompt gửi AI, câu trả lời gốc của AI, bảng GIỮ / BỎ / SỬA kèm lý do (loại ≥ 3 ca) |
-| `Y7_ThamDinhPageObject.md` | Prompt nhờ AI viết Page Object / test method, checklist thẩm định 6 điểm |
-| `Y7_BatAISai.md` | Ít nhất 1 lần AI trả lời SAI: sai ở đâu, vì sao sai, phát hiện bằng cách nào |
+| `Y7_PromptVaBangChonLoc.md` | Prompt gửi ChatGPT, câu trả lời nguyên văn (16 test case sắp xếp), bảng GIỮ / BỎ / SỬA kèm lý do (BỎ 7 ca) |
+| `Y7_ThamDinhPageObject.md` | Prompt nhờ AI viết Page Object + test method, câu trả lời nguyên văn, checklist thẩm định 6 điểm, bảng so sánh bản AI và bản đã sửa |
+| `Y7_BatAISai.md` | Lần bắt AI sai: Assert sai nghiệp vụ (tự so danh sách với chính nó) – vì sao sai, phát hiện bằng cách nào, chứng minh bằng test chạy thật |
 
-Nguyên tắc: câu trả lời của AI được dán **nguyên văn**, không sửa; mọi locator AI đưa ra đều đối chiếu với trang thật (DevTools) trước khi dùng.
+Code liên quan: `SauceDemoTests/Pages/AI_Goc/InventoryPageCuaAI.cs` (bản gốc AI, chỉ để đối chứng), `Pages/InventoryPage.cs` (bản đã sửa), `Tests/Y7_SapXepTests.cs`, `Tests/Y7_DoiChungCodeAITests.cs`, `Data/sort_cases.json`.
+
+Nguyên tắc: câu trả lời của AI được dán **nguyên văn**, không sửa; mọi locator và kỳ vọng AI đưa ra đều đối chiếu với trang thật trước khi dùng.

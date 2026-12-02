@@ -46,5 +46,21 @@
     "Steps": "Đăng nhập, thêm sản phẩm, Checkout, nhập Tên/Họ/Mã bưu chính từ Data/checkout_cases.json.",
     "Expected": "Ca hợp lệ tới Thank you for your order!; ca thiếu trường hiện đúng lỗi và ở lại checkout-step-one.",
     "Precondition": "Tài khoản và sản phẩm đọc từ Data/test_data.json."
+  },
+  {
+    "Match": "Y7_SapXepTests.",
+    "FileName": "Y7_ASM02_SapXep",
+    "Part": "Y7",
+    "Steps": "Đăng nhập, chọn kiểu sắp xếp KHÁC trước rồi mới chọn kiểu cần kiểm (dữ liệu Data/sort_cases.json), đọc tên và giá.",
+    "Expected": "Đủ 6 sản phẩm; tên đúng thứ tự A→Z/Z→A theo danh sách mong đợi trong JSON; giá tăng/giảm dần; đúng sản phẩm đầu/cuối; giỏ hàng giữ nguyên khi đổi kiểu.",
+    "Precondition": "Test viết từ đề xuất của AI sau khi thẩm định GIỮ/BỎ/SỬA (TaiLieuAI/)."
+  },
+  {
+    "Match": "Y7_DoiChungCodeAITests.",
+    "FileName": "Y7_ASM02_DoiChungAI",
+    "Part": "Y7",
+    "Steps": "Chạy lại nguyên logic code ChatGPT viết (Pages/AI_Goc) trong tình huống lẽ ra phải rớt.",
+    "Expected": "Minh chứng Assert của AI vẫn Passed khi không sắp xếp / không có sản phẩm; bản đã sửa thì rớt đúng.",
+    "Precondition": "Ca [Explicit] – chỉ chạy tay để lấy minh chứng."
   }
 ]
