@@ -10,7 +10,8 @@ namespace SauceDemoTests.Core;
 /// Vòng đời của MỌI ca test: [SetUp] tạo Chrome → mở SauceDemo;
 /// [TearDown] chụp ảnh → ghi log OK/RỚT → đóng Chrome (kể cả khi Assert rớt).
 /// File test chỉ kế thừa, KHÔNG tự tạo driver, KHÔNG có [SetUp]/[TearDown].
-/// (Y3: thêm ChoTuongMinh cho mọi thao tác. Y5 sẽ chuyển URL, trình duyệt, kích thước cửa sổ sang Config/appsettings.json.)
+/// Y4: test chỉ làm việc qua Page Object (thư mục Pages/), không chạm locator.
+/// (Y3: chờ tường minh ChoTuongMinh, nay nằm trong BasePage. Y5 sẽ chuyển URL, trình duyệt, kích thước cửa sổ sang Config/appsettings.json.)
 /// </summary>
 public abstract class BaseTest
 {
@@ -18,9 +19,6 @@ public abstract class BaseTest
 
     // Field instance (không static): mỗi ca có driver riêng.
     protected IWebDriver driver = null!;
-
-    /// <summary>Y3: mọi thao tác tìm/bấm/nhập trong test đều đi qua chờ tường minh này.</summary>
-    protected ChoTuongMinh cho = null!;
     private Stopwatch dongHo = new();
 
     [SetUp]
@@ -35,7 +33,6 @@ public abstract class BaseTest
             var options = new ChromeOptions();
             options.AddArgument("--window-size=1920,1080");
             driver = new ChromeDriver(options);
-            cho = new ChoTuongMinh(driver);
             driver.Navigate().GoToUrl(Url);
         }
         catch (Exception ex)

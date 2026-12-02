@@ -15,10 +15,25 @@ Y4: OOP & Page Object Model (Bài 4)
 
 ## Bài làm và trạng thái
 
-- [ ] Chưa làm — sẽ cập nhật khi tới Y4.
+- [x] **Y4.1:** Pages/BasePage.cs (abstract) giữ driver + ChoTuongMinh; hàm Tim / Bam / Nhap / LayChu / ChoUrl đều kèm chờ, phạm vi protected.
+- [x] **Y4.2:** Các Page riêng: LoginPage, InventoryPage, CartPage, CheckoutPage – mọi locator là `private readonly By`.
+- [x] **Y4.3:** Thư mục Tests/ không còn `By.` hay `FindElement` (đã tìm toàn bộ); test chỉ gọi hành vi Page và giữ Assert.
+- [x] **Y4.4:** Method chaining: LoginPage.DangNhap → InventoryPage.ThemVaoGio → MoGioHang → CartPage.BamCheckout → CheckoutPage.HoanTat.
+- [ ] **Y4.5:** Chạy lại toàn bộ test sau refactor vẫn xanh (chờ chạy).
+- [ ] **Y4.6:** Nâng cao – đổi locator ô Username chỉ sửa 1 dòng trong LoginPage.cs, `git diff --stat` = 1 file, chạy lại vẫn xanh (chờ làm).
+
+## Vì sao đổi giao diện chỉ sửa một chỗ
+
+Trước Y4, locator ô Username `By.Id("user-name")` được khai báo lặp lại trong 3 file test (Y2_DangNhapTests, Y2_GioHangTests, Y3_TinhHuongThucTeTests). Nếu trang đổi id, phải sửa cả 3 file và dễ sót.
+Sau Y4, locator đó chỉ còn ở field private `oTaiKhoan` trong `Pages/LoginPage.cs`. Mọi test đăng nhập đều gọi `LoginPage.DangNhap(...)`, nên khi giao diện đổi chỉ cần sửa đúng 1 dòng.
 
 ## Tệp liên quan / minh chứng
 
-- (sẽ bổ sung)
+- `SauceDemoTests/Pages/BasePage.cs`
+- `SauceDemoTests/Pages/LoginPage.cs`
+- `SauceDemoTests/Pages/InventoryPage.cs`
+- `SauceDemoTests/Pages/CartPage.cs`
+- `SauceDemoTests/Pages/CheckoutPage.cs`
+- `SauceDemoTests/Tests/` (4 file test đã refactor)
 
 **Chú ý:** `[x]` = đã có trong mã và đã chạy/làm thật; `[ ]` = cần chạy hoặc chụp thật rồi mới đánh dấu. Không đánh dấu PASS khi chưa có bằng chứng.
