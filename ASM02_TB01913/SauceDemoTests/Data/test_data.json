@@ -1,0 +1,15 @@
+{
+  "TieuDeTab": "Swag Labs",
+  "TieuDeTrangSanPham": "Products",
+  "TaiKhoanChuan": { "Username": "standard_user", "Password": "secret_sauce" },
+  "TaiKhoanCham":  { "Username": "performance_glitch_user", "Password": "secret_sauce" },
+  "TaiKhoanBiKhoa": { "Username": "locked_out_user", "Password": "secret_sauce" },
+  "MatKhauSai": "sai_mat_khau",
+  "SanPham": { "Ma": "sauce-labs-backpack", "Ten": "Sauce Labs Backpack" },
+  "KhachHang": { "Ten": "Binh Yen", "Ho": "Tran", "MaBuuChinh": "76000" },
+  "ThongBao": {
+    "BiKhoa": "Epic sadface: Sorry, this user has been locked out.",
+    "SaiMatKhau": "Epic sadface: Username and password do not match any user in this service",
+    "HoanTat": "Thank you for your order!"
+  }
+}

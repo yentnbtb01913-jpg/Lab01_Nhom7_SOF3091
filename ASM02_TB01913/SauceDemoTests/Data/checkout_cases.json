@@ -1,0 +1,7 @@
+[
+  { "TenCa": "01_Thuong_ThongTinHopLe",          "Loai": "Thường", "Ten": "Binh Yen", "Ho": "Tran",      "MaBuuChinh": "76000",  "ThanhCong": true,  "ThongBaoLoi": "" },
+  { "TenCa": "02_Bien_TiengVietVaKyTuDacBiet",   "Loai": "Biên",   "Ten": "Nguyễn @#$", "Ho": "Văn A %^&", "MaBuuChinh": "70000!", "ThanhCong": true,  "ThongBaoLoi": "" },
+  { "TenCa": "03_Loi_DeTrongTen",                "Loai": "Lỗi",    "Ten": "",         "Ho": "Tran",      "MaBuuChinh": "76000",  "ThanhCong": false, "ThongBaoLoi": "Error: First Name is required" },
+  { "TenCa": "04_Loi_DeTrongHo",                 "Loai": "Lỗi",    "Ten": "Binh Yen", "Ho": "",          "MaBuuChinh": "76000",  "ThanhCong": false, "ThongBaoLoi": "Error: Last Name is required" },
+  { "TenCa": "05_Loi_DeTrongMaBuuChinh",         "Loai": "Lỗi",    "Ten": "Binh Yen", "Ho": "Tran",      "MaBuuChinh": "",       "ThanhCong": false, "ThongBaoLoi": "Error: Postal Code is required" }
+]
