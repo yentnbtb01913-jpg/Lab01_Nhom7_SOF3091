@@ -1,0 +1,459 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="902f86cf-094b-4242-a46e-ae46b9637671" name="Admin@YAAI 2026-12-03 02:08:05" runUser="YAAI\Admin" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-03T02:08:05.9135117+07:00" queuing="2026-12-03T02:08:05.9135122+07:00" start="2026-12-03T02:08:03.8311870+07:00" finish="2026-12-03T02:08:28.9654040+07:00" />
+  <TestSettings name="default" id="229762ef-6627-46cc-895c-0a86bf603672">
+    <Deployment runDeploymentRoot="Admin_YAAI_2026-12-03_02_08_05" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="ec3bfa8a-109f-4796-8cd4-6f375839f3c7" testId="c0a6228a-93f1-79f5-488c-41a74623f969" testName="DangNhap_TaiKhoanHopLe_VaoTrangSanPham" computerName="YAAI" duration="00:00:03.0048130" startTime="2026-12-03T02:08:09.1387025+07:00" endTime="2026-12-03T02:08:12.1435133+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ec3bfa8a-109f-4796-8cd4-6f375839f3c7">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+URL: https://www.saucedemo.com/inventory.html | Tiêu đề trang: Products&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y2_ASM02_DangNhap_DangNhap_TaiKhoanHopLe_VaoTrangSanPham_Passed_20261203_020811_639_b8098a.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y2_ASM02_DangNhap_DangNhap_TaiKhoanHopLe_VaoTrangSanPham_Passed_20261203_020811_639_b8098a.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="3be8258f-e8d4-4cd9-b8e3-8339e7a0378c" testId="0800506d-ffcf-7765-0799-1a968247d871" testName="ThanhToan_ChuyenQuaTungBuoc_DenTrangHoanTat" computerName="YAAI" duration="00:00:03.9739430" startTime="2026-12-03T02:08:17.2034699+07:00" endTime="2026-12-03T02:08:21.1774118+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3be8258f-e8d4-4cd9-b8e3-8339e7a0378c">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+Trang hoàn tất: Thank you for your order!&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y3_ASM02_TinhHuong_ThanhToan_ChuyenQuaTungBuoc_DenTrangHoanTat_Passed_20261203_020820_623_7b6fcd.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y3_ASM02_TinhHuong_ThanhToan_ChuyenQuaTungBuoc_DenTrangHoanTat_Passed_20261203_020820_623_7b6fcd.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="0149ee54-33aa-4bca-b7c8-6674e58f4b03" testId="1751ed0d-f87e-7602-09e6-ca7f75ff3f19" testName="ThanhToan_04_Loi_DeTrongHo" computerName="YAAI" duration="00:00:02.9851600" startTime="2026-12-03T02:08:21.9884988+07:00" endTime="2026-12-03T02:08:24.9736589+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0149ee54-33aa-4bca-b7c8-6674e58f4b03">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Lỗi] 04_Loi_DeTrongHo: Ten='Binh Yen', Ho='', MaBuuChinh='76000'&#xD;
+Thông báo lỗi: Error: Last Name is required&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_ThanhToanData_ThanhToan_04_Loi_DeTrongHo_Passed_20261203_020824_607_141582.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y5_ASM02_ThanhToanData_ThanhToan_04_Loi_DeTrongHo_Passed_20261203_020824_607_141582.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="6b59398b-fe73-4d33-852e-831d923bfb3b" testId="093c51e5-d680-f79b-00e6-312d3933d263" testName="DangNhap_03_Bien_TrongUsername" computerName="YAAI" duration="00:00:02.2091230" startTime="2026-12-03T02:08:14.4521360+07:00" endTime="2026-12-03T02:08:16.6612584+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6b59398b-fe73-4d33-852e-831d923bfb3b">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Biên] 03_Bien_TrongUsername: Username='', Password='secret_sauce'&#xD;
+Thông báo lỗi: Epic sadface: Username is required&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_03_Bien_TrongUsername_Passed_20261203_020816_261_22ded8.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y5_ASM02_DangNhapData_DangNhap_03_Bien_TrongUsername_Passed_20261203_020816_261_22ded8.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="816b25fa-3566-4b16-a7d5-0119f821d77f" testId="be938c44-c4db-9bfa-d0eb-755f1503fa8b" testName="DangNhap_07_Loi_SaiMatKhau" computerName="YAAI" duration="00:00:02.4056690" startTime="2026-12-03T02:08:24.2095318+07:00" endTime="2026-12-03T02:08:26.6152003+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="816b25fa-3566-4b16-a7d5-0119f821d77f">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Lỗi] 07_Loi_SaiMatKhau: Username='standard_user', Password='sai_mat_khau'&#xD;
+Thông báo lỗi: Epic sadface: Username and password do not match any user in this service&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_07_Loi_SaiMatKhau_Passed_20261203_020826_276_3ade65.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y5_ASM02_DangNhapData_DangNhap_07_Loi_SaiMatKhau_Passed_20261203_020826_276_3ade65.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="aa7bc6c6-64de-42e3-bf57-0896185a700d" testId="e65fb948-e46e-1b3c-5d7c-caee7e57ef63" testName="DangNhap_05_Bien_UsernameVietHoa" computerName="YAAI" duration="00:00:02.5757740" startTime="2026-12-03T02:08:19.2426054+07:00" endTime="2026-12-03T02:08:21.8183814+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aa7bc6c6-64de-42e3-bf57-0896185a700d">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Biên] 05_Bien_UsernameVietHoa: Username='STANDARD_USER', Password='secret_sauce'&#xD;
+Thông báo lỗi: Epic sadface: Username and password do not match any user in this service&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_05_Bien_UsernameVietHoa_Passed_20261203_020821_464_8824ab.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y5_ASM02_DangNhapData_DangNhap_05_Bien_UsernameVietHoa_Passed_20261203_020821_464_8824ab.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="9bd40358-12d5-4c03-99c3-09ec0ba2e80e" testId="2d58a231-b87f-abbf-d133-4415ada24684" testName="ThemBalo_MoGioHang_CoDungSanPham" computerName="YAAI" duration="00:00:09.3226610" startTime="2026-12-03T02:08:04.6064641+07:00" endTime="2026-12-03T02:08:13.9291242+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9bd40358-12d5-4c03-99c3-09ec0ba2e80e">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+Số trên giỏ: 1 | Sản phẩm trong giỏ: Sauce Labs Backpack&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y2_ASM02_GioHang_ThemBalo_MoGioHang_CoDungSanPham_Passed_20261203_020808_831_cfea21.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y2_ASM02_GioHang_ThemBalo_MoGioHang_CoDungSanPham_Passed_20261203_020808_831_cfea21.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="9a803e15-5747-4167-b19d-cfef0563bac7" testId="34dbcdf1-354b-a5cf-ac33-16e8900cfb8f" testName="DangNhap_06_Loi_TaiKhoanBiKhoa" computerName="YAAI" duration="00:00:02.3908610" startTime="2026-12-03T02:08:21.8184445+07:00" endTime="2026-12-03T02:08:24.2093044+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9a803e15-5747-4167-b19d-cfef0563bac7">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Lỗi] 06_Loi_TaiKhoanBiKhoa: Username='locked_out_user', Password='secret_sauce'&#xD;
+Thông báo lỗi: Epic sadface: Sorry, this user has been locked out.&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_06_Loi_TaiKhoanBiKhoa_Passed_20261203_020823_873_c4e62d.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y5_ASM02_DangNhapData_DangNhap_06_Loi_TaiKhoanBiKhoa_Passed_20261203_020823_873_c4e62d.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="4606f3d2-ad91-480d-89a1-b6fbad9ae0f3" testId="1e958605-3512-d570-5e7e-04b1e0e839ff" testName="DangNhap_TaiKhoanBiKhoa_HienThongBaoLoi" computerName="YAAI" duration="00:00:04.5322250" startTime="2026-12-03T02:08:04.6064364+07:00" endTime="2026-12-03T02:08:09.1386611+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4606f3d2-ad91-480d-89a1-b6fbad9ae0f3">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+Thông báo lỗi: Epic sadface: Sorry, this user has been locked out.&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y2_ASM02_DangNhap_DangNhap_TaiKhoanBiKhoa_HienThongBaoLoi_Passed_20261203_020808_418_876a1e.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y2_ASM02_DangNhap_DangNhap_TaiKhoanBiKhoa_HienThongBaoLoi_Passed_20261203_020808_418_876a1e.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="3d1ae0c9-ab08-42d3-8d70-026f1148b47d" testId="b10880f2-aa9f-0d9a-018f-66a03721a0f1" testName="MoSauceDemo_TieuDeLaSwagLabs" computerName="YAAI" duration="00:00:03.9264030" startTime="2026-12-03T02:08:04.6063195+07:00" endTime="2026-12-03T02:08:08.5327205+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3d1ae0c9-ab08-42d3-8d70-026f1148b47d">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+Tiêu đề trang: Swag Labs&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y1_ASM02_TieuDe_MoSauceDemo_TieuDeLaSwagLabs_Passed_20261203_020807_695_33e722.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y1_ASM02_TieuDe_MoSauceDemo_TieuDeLaSwagLabs_Passed_20261203_020807_695_33e722.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="bf12b052-11cc-4368-9d57-3abb29de4f3d" testId="db0a7910-4bce-e5b0-40cc-f1a5daf8e402" testName="TaiKhoanTaiCham_ChoDenKhiVaoTrangSanPham" computerName="YAAI" duration="00:00:08.0869730" startTime="2026-12-03T02:08:09.1164382+07:00" endTime="2026-12-03T02:08:17.2034116+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bf12b052-11cc-4368-9d57-3abb29de4f3d">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+performance_glitch_user: đã chờ 5.57 giây tới khi thấy 'Products'.&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y3_ASM02_TinhHuong_TaiKhoanTaiCham_ChoDenKhiVaoTrangSanPham_Passed_20261203_020816_779_5542e2.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y3_ASM02_TinhHuong_TaiKhoanTaiCham_ChoDenKhiVaoTrangSanPham_Passed_20261203_020816_779_5542e2.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="c33abb58-e341-4a92-a3e9-c85ffbf4bc32" testId="bcc1a9f2-b574-cd31-b1db-73e58a423180" testName="ThanhToan_01_Thuong_ThongTinHopLe" computerName="YAAI" duration="00:00:03.1468550" startTime="2026-12-03T02:08:12.1443029+07:00" endTime="2026-12-03T02:08:15.2911568+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c33abb58-e341-4a92-a3e9-c85ffbf4bc32">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Thường] 01_Thuong_ThongTinHopLe: Ten='Binh Yen', Ho='Tran', MaBuuChinh='76000'&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_ThanhToanData_ThanhToan_01_Thuong_ThongTinHopLe_Passed_20261203_020814_972_6e2a33.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y5_ASM02_ThanhToanData_ThanhToan_01_Thuong_ThongTinHopLe_Passed_20261203_020814_972_6e2a33.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="fd6128dd-a369-481c-a0f9-c3df672ca100" testId="74fb7559-d561-6ca9-f0f3-078c6c55051b" testName="ThanhToan_05_Loi_DeTrongMaBuuChinh" computerName="YAAI" duration="00:00:02.7905930" startTime="2026-12-03T02:08:24.9736938+07:00" endTime="2026-12-03T02:08:27.7642871+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fd6128dd-a369-481c-a0f9-c3df672ca100">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Lỗi] 05_Loi_DeTrongMaBuuChinh: Ten='Binh Yen', Ho='Tran', MaBuuChinh=''&#xD;
+Thông báo lỗi: Error: Postal Code is required&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_ThanhToanData_ThanhToan_05_Loi_DeTrongMaBuuChinh_Passed_20261203_020827_392_f67e27.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y5_ASM02_ThanhToanData_ThanhToan_05_Loi_DeTrongMaBuuChinh_Passed_20261203_020827_392_f67e27.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="0b6bb79a-a250-4fef-a4dd-56c019ce46ac" testId="51bde73b-f88c-0989-2841-9104dcb93f0b" testName="ThanhToan_02_Bien_TiengVietVaKyTuDacBiet" computerName="YAAI" duration="00:00:03.4799370" startTime="2026-12-03T02:08:15.2912371+07:00" endTime="2026-12-03T02:08:18.7711740+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0b6bb79a-a250-4fef-a4dd-56c019ce46ac">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Biên] 02_Bien_TiengVietVaKyTuDacBiet: Ten='Nguyễn @#$', Ho='Văn A %^&amp;', MaBuuChinh='70000!'&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_ThanhToanData_ThanhToan_02_Bien_TiengVietVaKyTuDacBiet_Passed_20261203_020818_028_df348e.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y5_ASM02_ThanhToanData_ThanhToan_02_Bien_TiengVietVaKyTuDacBiet_Passed_20261203_020818_028_df348e.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="fcbe68ba-44f0-4b47-86d5-e603c11db3ed" testId="011bb688-5eed-6f3d-e353-5bfc1a665a4b" testName="DangNhap_04_Bien_TrongPassword" computerName="YAAI" duration="00:00:02.5810909" startTime="2026-12-03T02:08:16.6614224+07:00" endTime="2026-12-03T02:08:19.2425121+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fcbe68ba-44f0-4b47-86d5-e603c11db3ed">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Biên] 04_Bien_TrongPassword: Username='standard_user', Password=''&#xD;
+Thông báo lỗi: Epic sadface: Password is required&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_04_Bien_TrongPassword_Passed_20261203_020818_959_e9181d.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y5_ASM02_DangNhapData_DangNhap_04_Bien_TrongPassword_Passed_20261203_020818_959_e9181d.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="01d74516-a6bb-481a-9a48-6ed3f91077ad" testId="48b99c84-72b9-dd4c-4515-deef6cb851ca" testName="SaiMatKhau_ThongBaoLoiXuatHienSauKhiBam" computerName="YAAI" duration="00:00:04.5066950" startTime="2026-12-03T02:08:04.6096100+07:00" endTime="2026-12-03T02:08:09.1163029+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="01d74516-a6bb-481a-9a48-6ed3f91077ad">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+Thông báo lỗi: Epic sadface: Username and password do not match any user in this service&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y3_ASM02_TinhHuong_SaiMatKhau_ThongBaoLoiXuatHienSauKhiBam_Passed_20261203_020808_352_31cf29.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y3_ASM02_TinhHuong_SaiMatKhau_ThongBaoLoiXuatHienSauKhiBam_Passed_20261203_020808_352_31cf29.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="4a34dfd0-1466-4b93-be2f-1d3e61793b18" testId="be9a2fbf-e328-2fb7-23ce-7c66951d1cb2" testName="DangNhap_02_Thuong_TaiKhoanProblemUser" computerName="YAAI" duration="00:00:02.6972900" startTime="2026-12-03T02:08:11.7548038+07:00" endTime="2026-12-03T02:08:14.4520939+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4a34dfd0-1466-4b93-be2f-1d3e61793b18">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Thường] 02_Thuong_TaiKhoanProblemUser: Username='problem_user', Password='secret_sauce'&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_02_Thuong_TaiKhoanProblemUser_Passed_20261203_020814_056_858bf2.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y5_ASM02_DangNhapData_DangNhap_02_Thuong_TaiKhoanProblemUser_Passed_20261203_020814_056_858bf2.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="a7cc06fe-64aa-41cd-b7bf-00b10fdbf833" testId="8e46fc32-eae6-39a3-d7dc-ae50d53af1b5" testName="DangNhap_01_Thuong_TaiKhoanChuan" computerName="YAAI" duration="00:00:03.2185680" startTime="2026-12-03T02:08:08.5361423+07:00" endTime="2026-12-03T02:08:11.7547091+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a7cc06fe-64aa-41cd-b7bf-00b10fdbf833">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Thường] 01_Thuong_TaiKhoanChuan: Username='standard_user', Password='secret_sauce'&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_01_Thuong_TaiKhoanChuan_Passed_20261203_020811_213_48a399.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y5_ASM02_DangNhapData_DangNhap_01_Thuong_TaiKhoanChuan_Passed_20261203_020811_213_48a399.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="e67fb55a-8338-4787-9c70-4c24bffef204" testId="e4c12cd0-5e32-55ea-2e76-2c373d6cc136" testName="ThanhToan_03_Loi_DeTrongTen" computerName="YAAI" duration="00:00:03.2171470" startTime="2026-12-03T02:08:18.7712487+07:00" endTime="2026-12-03T02:08:21.9883951+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e67fb55a-8338-4787-9c70-4c24bffef204">
+      <Output>
+        <StdOut>Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Lỗi] 03_Loi_DeTrongTen: Ten='', Ho='Tran', MaBuuChinh='76000'&#xD;
+Thông báo lỗi: Error: First Name is required&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_ThanhToanData_ThanhToan_03_Loi_DeTrongTen_Passed_20261203_020821_636_99118e.png</StdOut>
+      </Output>
+      <ResultFiles>
+        <ResultFile path="YAAI\Y5_ASM02_ThanhToanData_ThanhToan_03_Loi_DeTrongTen_Passed_20261203_020821_636_99118e.png" />
+      </ResultFiles>
+    </UnitTestResult>
+    <UnitTestResult executionId="002adfaa-a240-4cdb-9530-36f0d3b1394e" testId="91ba5053-dba6-c764-fc27-11676d39e27b" testName="MinhChung_KhongCho_TaiKhoanTaiCham_Rot" computerName="YAAI" duration="00:00:00.0015830" startTime="2026-12-03T02:08:04.6064808+07:00" endTime="2026-12-03T02:08:04.6079887+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="002adfaa-a240-4cdb-9530-36f0d3b1394e">
+      <Output>
+        <StdOut>Chạy tay để chụp minh chứng lỗi khi KHÔNG chờ tường minh</StdOut>
+        <ErrorInfo>
+          <Message>Chạy tay để chụp minh chứng lỗi khi KHÔNG chờ tường minh</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="DangNhap_04_Bien_TrongPassword" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="011bb688-5eed-6f3d-e353-5bfc1a665a4b">
+      <Execution id="fcbe68ba-44f0-4b47-86d5-e603c11db3ed" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y5_DangNhapDataDrivenTests" name="DangNhap_04_Bien_TrongPassword" />
+    </UnitTest>
+    <UnitTest name="MinhChung_KhongCho_TaiKhoanTaiCham_Rot" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="91ba5053-dba6-c764-fc27-11676d39e27b">
+      <Execution id="002adfaa-a240-4cdb-9530-36f0d3b1394e" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y3_TinhHuongThucTeTests" name="MinhChung_KhongCho_TaiKhoanTaiCham_Rot" />
+    </UnitTest>
+    <UnitTest name="DangNhap_03_Bien_TrongUsername" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="093c51e5-d680-f79b-00e6-312d3933d263">
+      <Execution id="6b59398b-fe73-4d33-852e-831d923bfb3b" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y5_DangNhapDataDrivenTests" name="DangNhap_03_Bien_TrongUsername" />
+    </UnitTest>
+    <UnitTest name="ThanhToan_05_Loi_DeTrongMaBuuChinh" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="74fb7559-d561-6ca9-f0f3-078c6c55051b">
+      <Execution id="fd6128dd-a369-481c-a0f9-c3df672ca100" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y5_ThanhToanDataDrivenTests" name="ThanhToan_05_Loi_DeTrongMaBuuChinh" />
+    </UnitTest>
+    <UnitTest name="DangNhap_01_Thuong_TaiKhoanChuan" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="8e46fc32-eae6-39a3-d7dc-ae50d53af1b5">
+      <Execution id="a7cc06fe-64aa-41cd-b7bf-00b10fdbf833" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y5_DangNhapDataDrivenTests" name="DangNhap_01_Thuong_TaiKhoanChuan" />
+    </UnitTest>
+    <UnitTest name="DangNhap_02_Thuong_TaiKhoanProblemUser" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="be9a2fbf-e328-2fb7-23ce-7c66951d1cb2">
+      <Execution id="4a34dfd0-1466-4b93-be2f-1d3e61793b18" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y5_DangNhapDataDrivenTests" name="DangNhap_02_Thuong_TaiKhoanProblemUser" />
+    </UnitTest>
+    <UnitTest name="ThanhToan_ChuyenQuaTungBuoc_DenTrangHoanTat" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="0800506d-ffcf-7765-0799-1a968247d871">
+      <Execution id="3be8258f-e8d4-4cd9-b8e3-8339e7a0378c" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y3_TinhHuongThucTeTests" name="ThanhToan_ChuyenQuaTungBuoc_DenTrangHoanTat" />
+    </UnitTest>
+    <UnitTest name="DangNhap_TaiKhoanHopLe_VaoTrangSanPham" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="c0a6228a-93f1-79f5-488c-41a74623f969">
+      <Execution id="ec3bfa8a-109f-4796-8cd4-6f375839f3c7" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y2_DangNhapTests" name="DangNhap_TaiKhoanHopLe_VaoTrangSanPham" />
+    </UnitTest>
+    <UnitTest name="ThanhToan_02_Bien_TiengVietVaKyTuDacBiet" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="51bde73b-f88c-0989-2841-9104dcb93f0b">
+      <Execution id="0b6bb79a-a250-4fef-a4dd-56c019ce46ac" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y5_ThanhToanDataDrivenTests" name="ThanhToan_02_Bien_TiengVietVaKyTuDacBiet" />
+    </UnitTest>
+    <UnitTest name="DangNhap_06_Loi_TaiKhoanBiKhoa" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="34dbcdf1-354b-a5cf-ac33-16e8900cfb8f">
+      <Execution id="9a803e15-5747-4167-b19d-cfef0563bac7" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y5_DangNhapDataDrivenTests" name="DangNhap_06_Loi_TaiKhoanBiKhoa" />
+    </UnitTest>
+    <UnitTest name="MoSauceDemo_TieuDeLaSwagLabs" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="b10880f2-aa9f-0d9a-018f-66a03721a0f1">
+      <Execution id="3d1ae0c9-ab08-42d3-8d70-026f1148b47d" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y1_TieuDeTests" name="MoSauceDemo_TieuDeLaSwagLabs" />
+    </UnitTest>
+    <UnitTest name="ThanhToan_01_Thuong_ThongTinHopLe" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="bcc1a9f2-b574-cd31-b1db-73e58a423180">
+      <Execution id="c33abb58-e341-4a92-a3e9-c85ffbf4bc32" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y5_ThanhToanDataDrivenTests" name="ThanhToan_01_Thuong_ThongTinHopLe" />
+    </UnitTest>
+    <UnitTest name="DangNhap_05_Bien_UsernameVietHoa" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="e65fb948-e46e-1b3c-5d7c-caee7e57ef63">
+      <Execution id="aa7bc6c6-64de-42e3-bf57-0896185a700d" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y5_DangNhapDataDrivenTests" name="DangNhap_05_Bien_UsernameVietHoa" />
+    </UnitTest>
+    <UnitTest name="ThanhToan_04_Loi_DeTrongHo" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="1751ed0d-f87e-7602-09e6-ca7f75ff3f19">
+      <Execution id="0149ee54-33aa-4bca-b7c8-6674e58f4b03" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y5_ThanhToanDataDrivenTests" name="ThanhToan_04_Loi_DeTrongHo" />
+    </UnitTest>
+    <UnitTest name="SaiMatKhau_ThongBaoLoiXuatHienSauKhiBam" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="48b99c84-72b9-dd4c-4515-deef6cb851ca">
+      <Execution id="01d74516-a6bb-481a-9a48-6ed3f91077ad" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y3_TinhHuongThucTeTests" name="SaiMatKhau_ThongBaoLoiXuatHienSauKhiBam" />
+    </UnitTest>
+    <UnitTest name="ThemBalo_MoGioHang_CoDungSanPham" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="2d58a231-b87f-abbf-d133-4415ada24684">
+      <Execution id="9bd40358-12d5-4c03-99c3-09ec0ba2e80e" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y2_GioHangTests" name="ThemBalo_MoGioHang_CoDungSanPham" />
+    </UnitTest>
+    <UnitTest name="DangNhap_07_Loi_SaiMatKhau" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="be938c44-c4db-9bfa-d0eb-755f1503fa8b">
+      <Execution id="816b25fa-3566-4b16-a7d5-0119f821d77f" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y5_DangNhapDataDrivenTests" name="DangNhap_07_Loi_SaiMatKhau" />
+    </UnitTest>
+    <UnitTest name="TaiKhoanTaiCham_ChoDenKhiVaoTrangSanPham" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="db0a7910-4bce-e5b0-40cc-f1a5daf8e402">
+      <Execution id="bf12b052-11cc-4368-9d57-3abb29de4f3d" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y3_TinhHuongThucTeTests" name="TaiKhoanTaiCham_ChoDenKhiVaoTrangSanPham" />
+    </UnitTest>
+    <UnitTest name="ThanhToan_03_Loi_DeTrongTen" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="e4c12cd0-5e32-55ea-2e76-2c373d6cc136">
+      <Execution id="e67fb55a-8338-4787-9c70-4c24bffef204" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y5_ThanhToanDataDrivenTests" name="ThanhToan_03_Loi_DeTrongTen" />
+    </UnitTest>
+    <UnitTest name="DangNhap_TaiKhoanBiKhoa_HienThongBaoLoi" storage="c:\users\admin\music\sd22301\sof3091\git2\lab01_nhom7_sof3091\asm02_tb01913\saucedemotests\bin\debug\net10.0\saucedemotests.dll" id="1e958605-3512-d570-5e7e-04b1e0e839ff">
+      <Execution id="4606f3d2-ad91-480d-89a1-b6fbad9ae0f3" />
+      <TestMethod codeBase="C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll" adapterTypeName="executor://nunit3testexecutor/" className="SauceDemoTests.Tests.Y2_DangNhapTests" name="DangNhap_TaiKhoanBiKhoa_HienThongBaoLoi" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="c0a6228a-93f1-79f5-488c-41a74623f969" executionId="ec3bfa8a-109f-4796-8cd4-6f375839f3c7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0800506d-ffcf-7765-0799-1a968247d871" executionId="3be8258f-e8d4-4cd9-b8e3-8339e7a0378c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1751ed0d-f87e-7602-09e6-ca7f75ff3f19" executionId="0149ee54-33aa-4bca-b7c8-6674e58f4b03" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="093c51e5-d680-f79b-00e6-312d3933d263" executionId="6b59398b-fe73-4d33-852e-831d923bfb3b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="be938c44-c4db-9bfa-d0eb-755f1503fa8b" executionId="816b25fa-3566-4b16-a7d5-0119f821d77f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e65fb948-e46e-1b3c-5d7c-caee7e57ef63" executionId="aa7bc6c6-64de-42e3-bf57-0896185a700d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2d58a231-b87f-abbf-d133-4415ada24684" executionId="9bd40358-12d5-4c03-99c3-09ec0ba2e80e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="34dbcdf1-354b-a5cf-ac33-16e8900cfb8f" executionId="9a803e15-5747-4167-b19d-cfef0563bac7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1e958605-3512-d570-5e7e-04b1e0e839ff" executionId="4606f3d2-ad91-480d-89a1-b6fbad9ae0f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b10880f2-aa9f-0d9a-018f-66a03721a0f1" executionId="3d1ae0c9-ab08-42d3-8d70-026f1148b47d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="db0a7910-4bce-e5b0-40cc-f1a5daf8e402" executionId="bf12b052-11cc-4368-9d57-3abb29de4f3d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bcc1a9f2-b574-cd31-b1db-73e58a423180" executionId="c33abb58-e341-4a92-a3e9-c85ffbf4bc32" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="74fb7559-d561-6ca9-f0f3-078c6c55051b" executionId="fd6128dd-a369-481c-a0f9-c3df672ca100" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="51bde73b-f88c-0989-2841-9104dcb93f0b" executionId="0b6bb79a-a250-4fef-a4dd-56c019ce46ac" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="011bb688-5eed-6f3d-e353-5bfc1a665a4b" executionId="fcbe68ba-44f0-4b47-86d5-e603c11db3ed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="48b99c84-72b9-dd4c-4515-deef6cb851ca" executionId="01d74516-a6bb-481a-9a48-6ed3f91077ad" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="be9a2fbf-e328-2fb7-23ce-7c66951d1cb2" executionId="4a34dfd0-1466-4b93-be2f-1d3e61793b18" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8e46fc32-eae6-39a3-d7dc-ae50d53af1b5" executionId="a7cc06fe-64aa-41cd-b7bf-00b10fdbf833" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e4c12cd0-5e32-55ea-2e76-2c373d6cc136" executionId="e67fb55a-8338-4787-9c70-4c24bffef204" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="91ba5053-dba6-c764-fc27-11676d39e27b" executionId="002adfaa-a240-4cdb-9530-36f0d3b1394e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="20" executed="19" passed="19" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 5.0.0.0: Test execution started&#xD;
+Running all tests in C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\SauceDemoTests\bin\Debug\net10.0\SauceDemoTests.dll&#xD;
+   NUnit3TestExecutor discovered 19 of 20 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
+MinhChung_KhongCho_TaiKhoanTaiCham_Rot: Chạy tay để chụp minh chứng lỗi khi KHÔNG chờ tường minh&#xD;
+[2026-12-03 02:08:04.609 +07:00] [INFO] BẮT ĐẦU: ThemBalo_MoGioHang_CoDungSanPham&#xD;
+[2026-12-03 02:08:04.609 +07:00] [INFO] BẮT ĐẦU: DangNhap_TaiKhoanBiKhoa_HienThongBaoLoi&#xD;
+[2026-12-03 02:08:04.609 +07:00] [INFO] BẮT ĐẦU: MoSauceDemo_TieuDeLaSwagLabs&#xD;
+[2026-12-03 02:08:04.609 +07:00] [INFO] BẮT ĐẦU: SaiMatKhau_ThongBaoLoiXuatHienSauKhiBam&#xD;
+[2026-12-03 02:08:08.529 +07:00] [INFO] OK (Passed): MoSauceDemo_TieuDeLaSwagLabs — 3.9s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+Tiêu đề trang: Swag Labs&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y1_ASM02_TieuDe_MoSauceDemo_TieuDeLaSwagLabs_Passed_20261203_020807_695_33e722.png&#xD;
+&#xD;
+[2026-12-03 02:08:08.536 +07:00] [INFO] BẮT ĐẦU: DangNhap_01_Thuong_TaiKhoanChuan&#xD;
+[2026-12-03 02:08:09.111 +07:00] [INFO] OK (Passed): SaiMatKhau_ThongBaoLoiXuatHienSauKhiBam — 4.5s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+Thông báo lỗi: Epic sadface: Username and password do not match any user in this service&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y3_ASM02_TinhHuong_SaiMatKhau_ThongBaoLoiXuatHienSauKhiBam_Passed_20261203_020808_352_31cf29.png&#xD;
+&#xD;
+[2026-12-03 02:08:09.116 +07:00] [INFO] BẮT ĐẦU: TaiKhoanTaiCham_ChoDenKhiVaoTrangSanPham&#xD;
+[2026-12-03 02:08:09.137 +07:00] [INFO] OK (Passed): DangNhap_TaiKhoanBiKhoa_HienThongBaoLoi — 4.5s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+Thông báo lỗi: Epic sadface: Sorry, this user has been locked out.&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y2_ASM02_DangNhap_DangNhap_TaiKhoanBiKhoa_HienThongBaoLoi_Passed_20261203_020808_418_876a1e.png&#xD;
+&#xD;
+[2026-12-03 02:08:09.139 +07:00] [INFO] BẮT ĐẦU: DangNhap_TaiKhoanHopLe_VaoTrangSanPham&#xD;
+[2026-12-03 02:08:11.753 +07:00] [INFO] OK (Passed): DangNhap_01_Thuong_TaiKhoanChuan — 3.2s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Thường] 01_Thuong_TaiKhoanChuan: Username='standard_user', Password='secret_sauce'&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_01_Thuong_TaiKhoanChuan_Passed_20261203_020811_213_48a399.png&#xD;
+&#xD;
+[2026-12-03 02:08:11.755 +07:00] [INFO] BẮT ĐẦU: DangNhap_02_Thuong_TaiKhoanProblemUser&#xD;
+[2026-12-03 02:08:12.142 +07:00] [INFO] OK (Passed): DangNhap_TaiKhoanHopLe_VaoTrangSanPham — 3.0s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+URL: https://www.saucedemo.com/inventory.html | Tiêu đề trang: Products&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y2_ASM02_DangNhap_DangNhap_TaiKhoanHopLe_VaoTrangSanPham_Passed_20261203_020811_639_b8098a.png&#xD;
+&#xD;
+[2026-12-03 02:08:12.144 +07:00] [INFO] BẮT ĐẦU: ThanhToan_01_Thuong_ThongTinHopLe&#xD;
+[2026-12-03 02:08:13.927 +07:00] [INFO] OK (Passed): ThemBalo_MoGioHang_CoDungSanPham — 9.3s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+Số trên giỏ: 1 | Sản phẩm trong giỏ: Sauce Labs Backpack&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y2_ASM02_GioHang_ThemBalo_MoGioHang_CoDungSanPham_Passed_20261203_020808_831_cfea21.png&#xD;
+&#xD;
+[2026-12-03 02:08:14.451 +07:00] [INFO] OK (Passed): DangNhap_02_Thuong_TaiKhoanProblemUser — 2.7s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Thường] 02_Thuong_TaiKhoanProblemUser: Username='problem_user', Password='secret_sauce'&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_02_Thuong_TaiKhoanProblemUser_Passed_20261203_020814_056_858bf2.png&#xD;
+&#xD;
+[2026-12-03 02:08:14.452 +07:00] [INFO] BẮT ĐẦU: DangNhap_03_Bien_TrongUsername&#xD;
+[2026-12-03 02:08:15.287 +07:00] [INFO] OK (Passed): ThanhToan_01_Thuong_ThongTinHopLe — 3.1s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Thường] 01_Thuong_ThongTinHopLe: Ten='Binh Yen', Ho='Tran', MaBuuChinh='76000'&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_ThanhToanData_ThanhToan_01_Thuong_ThongTinHopLe_Passed_20261203_020814_972_6e2a33.png&#xD;
+&#xD;
+[2026-12-03 02:08:15.291 +07:00] [INFO] BẮT ĐẦU: ThanhToan_02_Bien_TiengVietVaKyTuDacBiet&#xD;
+[2026-12-03 02:08:16.655 +07:00] [INFO] OK (Passed): DangNhap_03_Bien_TrongUsername — 2.2s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Biên] 03_Bien_TrongUsername: Username='', Password='secret_sauce'&#xD;
+Thông báo lỗi: Epic sadface: Username is required&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_03_Bien_TrongUsername_Passed_20261203_020816_261_22ded8.png&#xD;
+&#xD;
+[2026-12-03 02:08:16.661 +07:00] [INFO] BẮT ĐẦU: DangNhap_04_Bien_TrongPassword&#xD;
+[2026-12-03 02:08:17.202 +07:00] [INFO] OK (Passed): TaiKhoanTaiCham_ChoDenKhiVaoTrangSanPham — 8.1s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+performance_glitch_user: đã chờ 5.57 giây tới khi thấy 'Products'.&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y3_ASM02_TinhHuong_TaiKhoanTaiCham_ChoDenKhiVaoTrangSanPham_Passed_20261203_020816_779_5542e2.png&#xD;
+&#xD;
+[2026-12-03 02:08:17.203 +07:00] [INFO] BẮT ĐẦU: ThanhToan_ChuyenQuaTungBuoc_DenTrangHoanTat&#xD;
+[2026-12-03 02:08:18.770 +07:00] [INFO] OK (Passed): ThanhToan_02_Bien_TiengVietVaKyTuDacBiet — 3.5s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Biên] 02_Bien_TiengVietVaKyTuDacBiet: Ten='Nguyễn @#$', Ho='Văn A %^&amp;', MaBuuChinh='70000!'&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_ThanhToanData_ThanhToan_02_Bien_TiengVietVaKyTuDacBiet_Passed_20261203_020818_028_df348e.png&#xD;
+&#xD;
+[2026-12-03 02:08:18.771 +07:00] [INFO] BẮT ĐẦU: ThanhToan_03_Loi_DeTrongTen&#xD;
+[2026-12-03 02:08:19.240 +07:00] [INFO] OK (Passed): DangNhap_04_Bien_TrongPassword — 2.6s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Biên] 04_Bien_TrongPassword: Username='standard_user', Password=''&#xD;
+Thông báo lỗi: Epic sadface: Password is required&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_04_Bien_TrongPassword_Passed_20261203_020818_959_e9181d.png&#xD;
+&#xD;
+[2026-12-03 02:08:19.242 +07:00] [INFO] BẮT ĐẦU: DangNhap_05_Bien_UsernameVietHoa&#xD;
+[2026-12-03 02:08:21.171 +07:00] [INFO] OK (Passed): ThanhToan_ChuyenQuaTungBuoc_DenTrangHoanTat — 4.0s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+Trang hoàn tất: Thank you for your order!&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y3_ASM02_TinhHuong_ThanhToan_ChuyenQuaTungBuoc_DenTrangHoanTat_Passed_20261203_020820_623_7b6fcd.png&#xD;
+&#xD;
+[2026-12-03 02:08:21.813 +07:00] [INFO] OK (Passed): DangNhap_05_Bien_UsernameVietHoa — 2.6s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Biên] 05_Bien_UsernameVietHoa: Username='STANDARD_USER', Password='secret_sauce'&#xD;
+Thông báo lỗi: Epic sadface: Username and password do not match any user in this service&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_05_Bien_UsernameVietHoa_Passed_20261203_020821_464_8824ab.png&#xD;
+&#xD;
+[2026-12-03 02:08:21.818 +07:00] [INFO] BẮT ĐẦU: DangNhap_06_Loi_TaiKhoanBiKhoa&#xD;
+[2026-12-03 02:08:21.987 +07:00] [INFO] OK (Passed): ThanhToan_03_Loi_DeTrongTen — 3.2s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Lỗi] 03_Loi_DeTrongTen: Ten='', Ho='Tran', MaBuuChinh='76000'&#xD;
+Thông báo lỗi: Error: First Name is required&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_ThanhToanData_ThanhToan_03_Loi_DeTrongTen_Passed_20261203_020821_636_99118e.png&#xD;
+&#xD;
+[2026-12-03 02:08:21.988 +07:00] [INFO] BẮT ĐẦU: ThanhToan_04_Loi_DeTrongHo&#xD;
+[2026-12-03 02:08:24.208 +07:00] [INFO] OK (Passed): DangNhap_06_Loi_TaiKhoanBiKhoa — 2.4s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Lỗi] 06_Loi_TaiKhoanBiKhoa: Username='locked_out_user', Password='secret_sauce'&#xD;
+Thông báo lỗi: Epic sadface: Sorry, this user has been locked out.&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_06_Loi_TaiKhoanBiKhoa_Passed_20261203_020823_873_c4e62d.png&#xD;
+&#xD;
+[2026-12-03 02:08:24.209 +07:00] [INFO] BẮT ĐẦU: DangNhap_07_Loi_SaiMatKhau&#xD;
+[2026-12-03 02:08:24.972 +07:00] [INFO] OK (Passed): ThanhToan_04_Loi_DeTrongHo — 3.0s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Lỗi] 04_Loi_DeTrongHo: Ten='Binh Yen', Ho='', MaBuuChinh='76000'&#xD;
+Thông báo lỗi: Error: Last Name is required&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_ThanhToanData_ThanhToan_04_Loi_DeTrongHo_Passed_20261203_020824_607_141582.png&#xD;
+&#xD;
+[2026-12-03 02:08:24.973 +07:00] [INFO] BẮT ĐẦU: ThanhToan_05_Loi_DeTrongMaBuuChinh&#xD;
+[2026-12-03 02:08:26.613 +07:00] [INFO] OK (Passed): DangNhap_07_Loi_SaiMatKhau — 2.4s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Lỗi] 07_Loi_SaiMatKhau: Username='standard_user', Password='sai_mat_khau'&#xD;
+Thông báo lỗi: Epic sadface: Username and password do not match any user in this service&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_DangNhapData_DangNhap_07_Loi_SaiMatKhau_Passed_20261203_020826_276_3ade65.png&#xD;
+&#xD;
+[2026-12-03 02:08:27.762 +07:00] [INFO] OK (Passed): ThanhToan_05_Loi_DeTrongMaBuuChinh — 2.8s&#xD;
+Browser=chrome; Headless=False; URL=https://www.saucedemo.com/&#xD;
+[Lỗi] 05_Loi_DeTrongMaBuuChinh: Ten='Binh Yen', Ho='Tran', MaBuuChinh=''&#xD;
+Thông báo lỗi: Error: Postal Code is required&#xD;
+[SCREENSHOT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\screenshots\Y5_ASM02_ThanhToanData_ThanhToan_05_Loi_DeTrongMaBuuChinh_Passed_20261203_020827_392_f67e27.png&#xD;
+&#xD;
+[TESTREPORT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\TestReport\TestReport11.html&#xD;
+[TESTREPORT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\TestReport\TestReport11.xlsx&#xD;
+[TESTREPORT] C:\Users\Admin\Music\SD22301\SOF3091\Git2\Lab01_Nhom7_SOF3091\ASM02_TB01913\TestReport\TestReport11.pdf&#xD;
+NUnit Adapter 5.0.0.0: Test execution complete&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

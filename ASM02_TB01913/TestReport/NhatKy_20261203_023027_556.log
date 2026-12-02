@@ -1,0 +1,4 @@
+[INFO] Bắt đầu lượt chạy: 2026-12-03T02:30:27.5560524+07:00
+[2026-12-03 02:30:27.569 +07:00] [INFO] BẮT ĐẦU: MinhChung_KhongCho_PhanTuTaiDong_Rot
+[2026-12-03 02:30:33.078 +07:00] [ERROR] RỚT: MinhChung_KhongCho_PhanTuTaiDong_Rot: OpenQA.Selenium.NoSuchElementException : no such element: Unable to locate element: {"method":"css selector","selector":"#finish h4"}
+  (Session info: chrome=158.0.8127.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception

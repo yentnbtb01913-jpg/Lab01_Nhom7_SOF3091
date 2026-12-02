@@ -4,3 +4,6 @@
 # Kết quả .trx khi chạy lệnh có --results-directory ./ketqua (trên CI được tải lên dạng artifact).
 ketqua/
 TestResults/
+
+# Y6: giữ file .trx trong TestReport/trx/, bỏ thư mục con chứa bản sao ảnh đính kèm (ảnh đã có trong screenshots/).
+TestReport/trx/*/
