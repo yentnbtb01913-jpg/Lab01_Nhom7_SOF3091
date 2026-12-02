@@ -5,7 +5,7 @@ namespace SauceDemoTests.Pages;
 /// <summary>Trang đăng nhập SauceDemo. Locator là field private – chỉ sửa ở đây khi giao diện đổi.</summary>
 public class LoginPage : BasePage
 {
-    private readonly By oTaiKhoan   = By.Id("user-name");
+    private readonly By oTaiKhoan   = By.CssSelector("[data-test='username']");
     private readonly By oMatKhau    = By.Id("password");
     private readonly By nutDangNhap = By.Id("login-button");
     private readonly By thongBaoLoi = By.CssSelector("[data-test='error']");
