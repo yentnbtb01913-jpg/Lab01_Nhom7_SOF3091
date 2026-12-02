@@ -1,5 +1,4 @@
 using OpenQA.Selenium;
-using OpenQA.Selenium.Support.UI;
 using SauceDemoTests.Core;
 
 namespace SauceDemoTests.Tests;
@@ -7,6 +6,7 @@ namespace SauceDemoTests.Tests;
 /// <summary>
 /// Y2 nâng cao – Luồng thứ hai: đăng nhập, thêm Sauce Labs Backpack vào giỏ, mở giỏ hàng,
 /// kiểm tra số trên biểu tượng giỏ và tên sản phẩm trong giỏ.
+/// Y3: mọi thao tác đi qua ChoTuongMinh (chờ tường minh).
 /// </summary>
 [TestFixture]
 public class Y2_GioHangTests : BaseTest
@@ -22,19 +22,17 @@ public class Y2_GioHangTests : BaseTest
     [Test]
     public void ThemBalo_MoGioHang_CoDungSanPham()
     {
-        var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(10));
+        cho.Nhap(OTaiKhoan, "standard_user");
+        cho.Nhap(OMatKhau, "secret_sauce");
+        cho.Click(NutDangNhap);
+        cho.UrlChua("inventory.html");
 
-        driver.FindElement(OTaiKhoan).SendKeys("standard_user");
-        driver.FindElement(OMatKhau).SendKeys("secret_sauce");
-        driver.FindElement(NutDangNhap).Click();
-        wait.Until(d => d.Url.Contains("inventory.html"));
+        cho.Click(NutThemBalo);
+        string soLuong = cho.Chu(SoTrenGio);
 
-        wait.Until(d => d.FindElement(NutThemBalo)).Click();
-        string soLuong = wait.Until(d => d.FindElement(SoTrenGio)).Text;
-
-        driver.FindElement(LienKetGio).Click();
-        wait.Until(d => d.Url.Contains("cart.html"));
-        string tenSanPham = wait.Until(d => d.FindElement(TenTrongGio)).Text;
+        cho.Click(LienKetGio);
+        cho.UrlChua("cart.html");
+        string tenSanPham = cho.Chu(TenTrongGio);
         TestContext.Out.WriteLine($"Số trên giỏ: {soLuong} | Sản phẩm trong giỏ: {tenSanPham}");
 
         Assert.Multiple(() =>

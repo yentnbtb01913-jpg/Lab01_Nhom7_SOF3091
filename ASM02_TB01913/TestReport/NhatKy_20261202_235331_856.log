@@ -1,0 +1,7 @@
+[INFO] Bắt đầu lượt chạy: 2026-12-02T23:53:31.8567581+07:00
+[2026-12-02 23:53:31.869 +07:00] [INFO] BẮT ĐẦU: SaiMatKhau_ThongBaoLoiXuatHienSauKhiBam
+[2026-12-02 23:53:35.742 +07:00] [INFO] OK (Passed): SaiMatKhau_ThongBaoLoiXuatHienSauKhiBam — 3.9s
+[2026-12-02 23:53:35.747 +07:00] [INFO] BẮT ĐẦU: TaiKhoanTaiCham_ChoDenKhiVaoTrangSanPham
+[2026-12-02 23:53:43.351 +07:00] [INFO] OK (Passed): TaiKhoanTaiCham_ChoDenKhiVaoTrangSanPham — 7.6s
+[2026-12-02 23:53:43.352 +07:00] [INFO] BẮT ĐẦU: ThanhToan_ChuyenQuaTungBuoc_DenTrangHoanTat
+[2026-12-02 23:53:46.723 +07:00] [INFO] OK (Passed): ThanhToan_ChuyenQuaTungBuoc_DenTrangHoanTat — 3.4s

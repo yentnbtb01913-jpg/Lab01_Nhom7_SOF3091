@@ -1,5 +1,4 @@
 using OpenQA.Selenium;
-using OpenQA.Selenium.Support.UI;
 using SauceDemoTests.Core;
 
 namespace SauceDemoTests.Tests;
@@ -7,6 +6,7 @@ namespace SauceDemoTests.Tests;
 /// <summary>
 /// Y2 – Luồng đăng nhập: nhập tài khoản, mật khẩu, bấm Login, xác nhận vào trang sản phẩm.
 /// Locator ổn định: id (user-name, password, login-button) và data-test (title, error).
+/// Y3: mọi thao tác đi qua ChoTuongMinh (chờ tường minh), không gọi FindElement trực tiếp.
 /// </summary>
 [TestFixture]
 public class Y2_DangNhapTests : BaseTest
@@ -19,9 +19,9 @@ public class Y2_DangNhapTests : BaseTest
 
     private void DangNhap(string taiKhoan, string matKhau)
     {
-        driver.FindElement(OTaiKhoan).SendKeys(taiKhoan);
-        driver.FindElement(OMatKhau).SendKeys(matKhau);
-        driver.FindElement(NutDangNhap).Click();
+        cho.Nhap(OTaiKhoan, taiKhoan);
+        cho.Nhap(OMatKhau, matKhau);
+        cho.Click(NutDangNhap);
     }
 
     [Test]
@@ -29,9 +29,8 @@ public class Y2_DangNhapTests : BaseTest
     {
         DangNhap("standard_user", "secret_sauce");
 
-        var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(10));
-        wait.Until(d => d.Url.Contains("inventory.html"));
-        string tieuDe = wait.Until(d => d.FindElement(TieuDeTrang)).Text;
+        cho.UrlChua("inventory.html");
+        string tieuDe = cho.Chu(TieuDeTrang);
         TestContext.Out.WriteLine($"URL: {driver.Url} | Tiêu đề trang: {tieuDe}");
 
         Assert.Multiple(() =>
@@ -46,13 +45,12 @@ public class Y2_DangNhapTests : BaseTest
     {
         DangNhap("locked_out_user", "secret_sauce");
 
-        var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(10));
-        IWebElement loi = wait.Until(d => d.FindElement(ThongBaoLoi));
-        TestContext.Out.WriteLine("Thông báo lỗi: " + loi.Text);
+        string loi = cho.Chu(ThongBaoLoi);
+        TestContext.Out.WriteLine("Thông báo lỗi: " + loi);
 
         Assert.Multiple(() =>
         {
-            Assert.That(loi.Text, Is.EqualTo("Epic sadface: Sorry, this user has been locked out."));
+            Assert.That(loi, Is.EqualTo("Epic sadface: Sorry, this user has been locked out."));
             Assert.That(driver.Url, Does.Not.Contain("inventory.html"), "Tài khoản bị khóa không được vào trang sản phẩm.");
         });
     }
