@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/TaiLieu/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="SauceDemoTests/SauceDemoTests.csproj" />
+</Solution>
