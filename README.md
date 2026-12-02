@@ -1,7 +1,9 @@
-# SOF3091 – KIỂM THỬ NÂNG CAO CÙNG AI – README TỔNG HỢP LAB 1 ĐẾN LAB 8
+# SOF3091 – KIỂM THỬ NÂNG CAO CÙNG AI – README TỔNG HỢP LAB 1–8 VÀ ASSIGNMENT
 
-[![Lab8 - Chay test tu dong](https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091/actions/workflows/tests.yml/badge.svg)](https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091/actions/workflows/tests.yml)
+[![CI - Lab8 va ASM02](https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091/actions/workflows/tests.yml/badge.svg)](https://github.com/yentnbtb01913-jpg/Lab01_Nhom7_SOF3091/actions/workflows/tests.yml)
 
+> **Assignment (ASM02 – TB01913):** framework kiểm thử tự động SauceDemo hoàn chỉnh theo 10 yêu cầu Y1–Y10 – POM, chờ tường minh, Data-Driven, chạy song song, thẩm định AI, CI GitHub Actions, 27 test xanh → [`ASM02_TB01913/README.md`](ASM02_TB01913/README.md)
+>
 > **Dự án tổng kết (Lab 8):** framework kiểm thử tự động SauceDemo với C#, NUnit, Selenium, POM, 20 ca và CI GitHub Actions → [`Lab8/README.md`](Lab8/README.md)
 
 | | |
@@ -27,6 +29,7 @@ File này tổng hợp tám bài Lab trong một nơi: mỗi Lab có mục tiêu
 | [6](#lab6) | Category, logging, HTML report, parallel test | SauceDemo | 15 Passed | `Lab6/TestReport/` |
 | [7](#lab7) | Dùng AI sinh ca kiểm thử, viết code POM, debug (checkout) | SauceDemo | 19 Passed (+ D01 Failed có chủ đích) | `Lab7/TestReport/` |
 | [8](Lab8/README.md) | Capstone: framework hoàn chỉnh, 20 ca, Git/PR, CI GitHub Actions, README | SauceDemo | 20 Passed × 3 lượt liên tiếp; CI GitHub Actions xanh | `Lab8/TestReport/` |
+| [ASM02](ASM02_TB01913/README.md) | Assignment: framework hoàn chỉnh Y1–Y10, thẩm định AI, conflict, CI | SauceDemo, the-internet | 27 Passed; CI GitHub Actions xanh | `ASM02_TB01913/TestReport/` |
 
 ## Cách đọc và cách chạy
 
