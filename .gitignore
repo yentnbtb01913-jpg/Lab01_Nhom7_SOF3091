@@ -361,3 +361,5 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Ban sao luu bao cao Word truoc khi viet lai (khong dua len GitHub)
+ASM02_NHOM7/*_BanGoc.docx

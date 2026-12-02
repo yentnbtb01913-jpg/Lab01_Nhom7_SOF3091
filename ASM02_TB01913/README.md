@@ -106,15 +106,15 @@ Sau mỗi lần chạy: ảnh nằm trong `screenshots/`, báo cáo HTML/Excel/P
 
 | Test Explorer – Data-Driven | Báo cáo HTML tự xuất |
 |---|---|
-| ![Test Explorer](screenshots/minhchung/Y5_03_TestExplorer_DataDriven.jpg) | ![Báo cáo HTML](screenshots/minhchung/Y6_02_BaoCaoHtml_2.jpg) |
+| ![Test Explorer](screenshots/minhchung/Y5_03_Ca01.png) | ![Báo cáo HTML](screenshots/minhchung/Y6_04_BaoCaoHtml.png) |
 
 | CI xanh trên GitHub Actions | CI đỏ khi cố ý làm sai 1 test (Y9) |
 |---|---|
-| ![CI xanh](screenshots/minhchung/Y9_02_CIXanh_2.jpg) | ![CI đỏ](screenshots/minhchung/Y9_04_CIDo_Log.jpg) |
+| ![CI xanh](screenshots/minhchung/Y9_05_CIXanhASM02.png) | ![CI đỏ](screenshots/minhchung/Y9_10_LogDoChiTiet.png) |
 
 | Giải quyết conflict (Y8) | Bắt AI sai (Y7) |
 |---|---|
-| ![Conflict](screenshots/minhchung/Y8_01_Conflict_11.jpg) | ![AI sai](screenshots/minhchung/Y7_04_AISai.jpg) |
+| ![Conflict](screenshots/minhchung/Y8_06_DauConflictVSCode.png) | ![AI sai](screenshots/minhchung/Y7_04_BangChungAISai.png) |
 
 ## 10 yêu cầu của đề – xem ở đâu
 
