@@ -38,10 +38,4 @@ public class InventoryPage : BasePage
         Bam(lienKetGio);
         return new CartPage(driver).ChoHienThi();
     }
-
-    /// <summary>
-    /// CHỈ dùng cho minh chứng Y3 (ca [Explicit]): đọc tiêu đề NGAY, không chờ,
-    /// để thấy lỗi NoSuchElementException khi trang chưa kịp tải.
-    /// </summary>
-    public string LayTieuDeKhongCho() => driver.FindElement(tieuDe).Text;
 }

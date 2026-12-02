@@ -58,6 +58,12 @@ public sealed class ThongBaoMongDoi
     public string HoanTat    { get; set; } = "";
 }
 
+public sealed class TrangTaiDong
+{
+    public string Url    { get; set; } = "";
+    public string KetQua { get; set; } = "";
+}
+
 public sealed class DuLieuChung
 {
     public string          TieuDeTab          { get; set; } = "";
@@ -69,6 +75,7 @@ public sealed class DuLieuChung
     public SanPham         SanPham            { get; set; } = new();
     public KhachHang       KhachHang          { get; set; } = new();
     public ThongBaoMongDoi ThongBao           { get; set; } = new();
+    public TrangTaiDong    TrangTaiDong       { get; set; } = new();
 }
 
 /// <summary>Một dòng của dang_nhap_cases.json. Loai = Thường / Biên / Lỗi.</summary>
