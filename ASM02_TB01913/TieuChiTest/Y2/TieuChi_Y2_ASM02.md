@@ -18,8 +18,8 @@ Y2: Tự động hóa luồng với Selenium (Bài 2)
 - [x] **Y2.1:** Y2_DangNhapTests: đăng nhập hợp lệ vào inventory.html, tiêu đề Products; tài khoản bị khóa hiện đúng thông báo.
 - [x] **Y2.2:** Locator: id user-name / password / login-button / add-to-cart-sauce-labs-backpack; data-test title / error / shopping-cart-badge / shopping-cart-link / inventory-item-name. Không dùng XPath.
 - [x] **Y2.3:** Y2_GioHangTests: thêm Backpack, giỏ hiện 1, mở giỏ có đúng Sauce Labs Backpack.
-- [ ] **Y2.4:** Chạy thật trên máy: 4/4 Passed (chờ chạy).
-- [ ] **Y2.5:** PR Y2 đã merge (chờ làm).
+- [x] **Y2.4:** Chạy thật trên máy 02/12/2026: 2 lượt, mỗi lượt 4/4 Passed (TestReport.html, TestReport1.html; 8 ảnh trong screenshots/).
+- [x] **Y2.5:** PR #20 và PR #21 (feat/y2-luong-dang-nhap-gio-hang) đã merge vào master. (PR #20 chỉ chứa việc xóa file Y1 cũ do lệnh git add chạy sai thư mục; PR #21 bổ sung phần còn lại.)
 
 ## Tệp liên quan / minh chứng
 

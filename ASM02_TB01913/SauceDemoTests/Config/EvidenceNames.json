@@ -22,5 +22,13 @@
     "Steps": "Đăng nhập standard_user, thêm Sauce Labs Backpack, mở giỏ hàng.",
     "Expected": "Biểu tượng giỏ hiện 1; trong giỏ có đúng Sauce Labs Backpack.",
     "Precondition": "Giỏ hàng trống khi bắt đầu (Chrome mới)."
+  },
+  {
+    "Match": "Y3_TinhHuongThucTeTests.",
+    "FileName": "Y3_ASM02_TinhHuong",
+    "Part": "Y3",
+    "Steps": "Tài khoản tải chậm performance_glitch_user / sai mật khẩu / Checkout qua từng bước – mọi thao tác dùng chờ tường minh.",
+    "Expected": "Vào được Products sau khi chờ; hiện đúng thông báo sai mật khẩu; đi hết các bước tới Thank you for your order!",
+    "Precondition": "Không ngủ cố định; WebDriverWait tối đa 10 giây (20 giây cho tài khoản chậm)."
   }
 ]
