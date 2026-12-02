@@ -4,6 +4,8 @@
     <File Path="DeBai.pdf" />
     <File Path="tuantu.runsettings" />
     <File Path="songsong.runsettings" />
+    <File Path="ci.runsettings" />
+    <File Path="../.github/workflows/tests.yml" />
   </Folder>
   <Folder Name="/TaiLieuAI/">
     <File Path="TaiLieuAI/README.md" />
