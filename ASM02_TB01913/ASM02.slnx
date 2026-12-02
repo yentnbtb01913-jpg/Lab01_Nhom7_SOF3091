@@ -1,6 +1,22 @@
 <Solution>
   <Folder Name="/TaiLieu/">
     <File Path="README.md" />
+    <File Path="DeBai.pdf" />
+  </Folder>
+  <Folder Name="/TaiLieuAI/">
+    <File Path="TaiLieuAI/README.md" />
+  </Folder>
+  <Folder Name="/TieuChiTest/">
+    <File Path="TieuChiTest/Y1/TieuChi_Y1_ASM02.md" />
+    <File Path="TieuChiTest/Y2/TieuChi_Y2_ASM02.md" />
+    <File Path="TieuChiTest/Y3/TieuChi_Y3_ASM02.md" />
+    <File Path="TieuChiTest/Y4/TieuChi_Y4_ASM02.md" />
+    <File Path="TieuChiTest/Y5/TieuChi_Y5_ASM02.md" />
+    <File Path="TieuChiTest/Y6/TieuChi_Y6_ASM02.md" />
+    <File Path="TieuChiTest/Y7/TieuChi_Y7_ASM02.md" />
+    <File Path="TieuChiTest/Y8/TieuChi_Y8_ASM02.md" />
+    <File Path="TieuChiTest/Y9/TieuChi_Y9_ASM02.md" />
+    <File Path="TieuChiTest/Y10/TieuChi_Y10_ASM02.md" />
   </Folder>
   <Project Path="SauceDemoTests/SauceDemoTests.csproj" />
 </Solution>

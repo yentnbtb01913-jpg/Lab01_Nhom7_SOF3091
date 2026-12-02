@@ -10,6 +10,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.104.2" />
+    <PackageReference Include="QuestPDF" Version="2025.7.1" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.0" />
     <PackageReference Include="NUnit" Version="4.3.2" />
     <PackageReference Include="NUnit.Analyzers" Version="4.7.0" />
@@ -20,6 +22,22 @@
 
   <ItemGroup>
     <Using Include="NUnit.Framework" />
+  </ItemGroup>
+
+  <!-- Mô tả từng nhóm ca cho báo cáo (không ảnh hưởng Passed/Failed) – phải chép ra bin/ khi build. -->
+  <ItemGroup>
+    <None Update="Config\*.json" CopyToOutputDirectory="Always" />
+  </ItemGroup>
+
+  <!-- Hiển thị ảnh và báo cáo do NUnit tạo ra trong Solution Explorer (giống các Lab). -->
+  <ItemGroup Label="KetQuaTestTrongSolutionExplorer">
+    <Folder Include="screenshots\" />
+    <Folder Include="TestReport\" />
+    <None Include="..\screenshots\*.png" Link="screenshots\%(Filename)%(Extension)" />
+    <None Include="..\TestReport\*.pdf" Link="TestReport\%(Filename)%(Extension)" />
+    <None Include="..\TestReport\*.xlsx" Link="TestReport\%(Filename)%(Extension)" />
+    <None Include="..\TestReport\*.html" Link="TestReport\%(Filename)%(Extension)" />
+    <None Include="..\TestReport\*.log" Link="TestReport\%(Filename)%(Extension)" />
   </ItemGroup>
 
 </Project>
