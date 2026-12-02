@@ -2,6 +2,8 @@
   <Folder Name="/TaiLieu/">
     <File Path="README.md" />
     <File Path="DeBai.pdf" />
+    <File Path="tuantu.runsettings" />
+    <File Path="songsong.runsettings" />
   </Folder>
   <Folder Name="/TaiLieuAI/">
     <File Path="TaiLieuAI/README.md" />
