@@ -1,5 +1,6 @@
 using System.Diagnostics;
 using SauceDemoTests.Core;
+using SauceDemoTests.Data;
 using SauceDemoTests.Pages;
 
 namespace SauceDemoTests.Tests;
@@ -10,11 +11,13 @@ namespace SauceDemoTests.Tests;
 ///  2) Thông báo lỗi xuất hiện sau khi bấm (sai mật khẩu).
 ///  3) Trang chuyển bước: Checkout bước 1 → bước 2 → hoàn tất.
 /// Ca [Explicit] cuối cùng cố tình KHÔNG chờ để thấy lỗi thật khi thiếu đồng bộ (chỉ chạy tay để chụp minh chứng).
-/// Y4: viết lại theo Page Object, kịch bản và Assert giữ nguyên.
+/// Y4: viết theo Page Object. Y5: dữ liệu lấy từ Data/test_data.json.
 /// </summary>
 [TestFixture]
 public class Y3_TinhHuongThucTeTests : BaseTest
 {
+    private static DuLieuChung D => DuLieuTest.Chung;
+
     [Test]
     public void TaiKhoanTaiCham_ChoDenKhiVaoTrangSanPham()
     {
@@ -22,41 +25,41 @@ public class Y3_TinhHuongThucTeTests : BaseTest
 
         // Tài khoản này cố tình làm chậm: chờ tối đa 20 giây, có trang là đi tiếp ngay.
         string tieuDe = new LoginPage(driver)
-            .DangNhap("performance_glitch_user", "secret_sauce")
+            .DangNhap(D.TaiKhoanCham.Username, D.TaiKhoanCham.Password)
             .ChoHienThi(soGiay: 20)
             .LayTieuDe();
         dongHo.Stop();
 
         TestContext.Out.WriteLine($"performance_glitch_user: đã chờ {dongHo.Elapsed.TotalSeconds:0.00} giây tới khi thấy '{tieuDe}'.");
-        Assert.That(tieuDe, Is.EqualTo("Products"));
+        Assert.That(tieuDe, Is.EqualTo(D.TieuDeTrangSanPham));
     }
 
     [Test]
     public void SaiMatKhau_ThongBaoLoiXuatHienSauKhiBam()
     {
         string loi = new LoginPage(driver)
-            .DangNhapThatBai("standard_user", "sai_mat_khau")
+            .DangNhapThatBai(D.TaiKhoanChuan.Username, D.MatKhauSai)
             .LayThongBaoLoi();
         TestContext.Out.WriteLine("Thông báo lỗi: " + loi);
 
-        Assert.That(loi, Is.EqualTo("Epic sadface: Username and password do not match any user in this service"));
+        Assert.That(loi, Is.EqualTo(D.ThongBao.SaiMatKhau));
     }
 
     [Test]
     public void ThanhToan_ChuyenQuaTungBuoc_DenTrangHoanTat()
     {
         string camOn = new LoginPage(driver)
-            .DangNhap("standard_user", "secret_sauce")
+            .DangNhap(D.TaiKhoanChuan.Username, D.TaiKhoanChuan.Password)
             .ChoHienThi()
-            .ThemVaoGio("sauce-labs-backpack")
+            .ThemVaoGio(D.SanPham.Ma)
             .MoGioHang()
             .BamCheckout()
-            .NhapThongTinVaTiepTuc("Binh Yen", "Tran", "76000")
+            .NhapThongTinVaTiepTuc(D.KhachHang.Ten, D.KhachHang.Ho, D.KhachHang.MaBuuChinh)
             .HoanTat()
             .LayLoiCamOn();
         TestContext.Out.WriteLine("Trang hoàn tất: " + camOn);
 
-        Assert.That(camOn, Is.EqualTo("Thank you for your order!"));
+        Assert.That(camOn, Is.EqualTo(D.ThongBao.HoanTat));
     }
 
     /// <summary>
@@ -67,8 +70,8 @@ public class Y3_TinhHuongThucTeTests : BaseTest
     public void MinhChung_KhongCho_TaiKhoanTaiCham_Rot()
     {
         string tieuDe = new LoginPage(driver)
-            .DangNhap("performance_glitch_user", "secret_sauce")
+            .DangNhap(D.TaiKhoanCham.Username, D.TaiKhoanCham.Password)
             .LayTieuDeKhongCho();
-        Assert.That(tieuDe, Is.EqualTo("Products"));
+        Assert.That(tieuDe, Is.EqualTo(D.TieuDeTrangSanPham));
     }
 }

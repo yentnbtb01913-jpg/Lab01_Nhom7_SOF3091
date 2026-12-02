@@ -11,6 +11,7 @@ public class CheckoutPage : BasePage
     private readonly By nutTiepTuc  = By.Id("continue");
     private readonly By nutHoanTat  = By.Id("finish");
     private readonly By loiCamOn    = By.CssSelector("[data-test='complete-header']");
+    private readonly By thongBaoLoi = By.CssSelector("[data-test='error']");
 
     public CheckoutPage(IWebDriver driver) : base(driver) { }
 
@@ -20,16 +21,26 @@ public class CheckoutPage : BasePage
         return this;
     }
 
-    /// <summary>Nhập Tên, Họ, Mã bưu chính rồi bấm Continue → chờ sang bước xác nhận.</summary>
-    public CheckoutPage NhapThongTinVaTiepTuc(string ten, string ho, string maBuuChinh)
+    /// <summary>Nhập Tên, Họ, Mã bưu chính rồi bấm Continue (chưa chờ chuyển trang – dùng cho ca lỗi).</summary>
+    public CheckoutPage NhapThongTinVaBamTiepTuc(string ten, string ho, string maBuuChinh)
     {
         Nhap(oTen, ten);
         Nhap(oHo, ho);
         Nhap(oMaBuuChinh, maBuuChinh);
         Bam(nutTiepTuc);
+        return this;
+    }
+
+    /// <summary>Nhập thông tin hợp lệ, bấm Continue → chờ sang bước xác nhận (step-two).</summary>
+    public CheckoutPage NhapThongTinVaTiepTuc(string ten, string ho, string maBuuChinh)
+    {
+        NhapThongTinVaBamTiepTuc(ten, ho, maBuuChinh);
         ChoUrl("checkout-step-two.html");
         return this;
     }
+
+    /// <summary>Thiếu thông tin: chờ thông báo lỗi hiện ra rồi đọc nội dung.</summary>
+    public string LayThongBaoLoi() => LayChu(thongBaoLoi);
 
     /// <summary>Bấm Finish → chờ trang hoàn tất.</summary>
     public CheckoutPage HoanTat()

@@ -30,5 +30,21 @@
     "Steps": "Tài khoản tải chậm performance_glitch_user / sai mật khẩu / Checkout qua từng bước – mọi thao tác dùng chờ tường minh.",
     "Expected": "Vào được Products sau khi chờ; hiện đúng thông báo sai mật khẩu; đi hết các bước tới Thank you for your order!",
     "Precondition": "Không ngủ cố định; WebDriverWait tối đa 10 giây (20 giây cho tài khoản chậm)."
+  },
+  {
+    "Match": "Y5_DangNhapDataDrivenTests.",
+    "FileName": "Y5_ASM02_DangNhapData",
+    "Part": "Y5",
+    "Steps": "Đọc từng dòng Data/dang_nhap_cases.json (TestCaseSource), nhập Username/Password, bấm Login.",
+    "Expected": "Ca Thường vào Products; ca Biên/Lỗi hiện ĐÚNG chuỗi ThongBaoLoi trong JSON và không vào trang sản phẩm.",
+    "Precondition": "URL, trình duyệt, timeout đọc từ Config/appsettings.json."
+  },
+  {
+    "Match": "Y5_ThanhToanDataDrivenTests.",
+    "FileName": "Y5_ASM02_ThanhToanData",
+    "Part": "Y5",
+    "Steps": "Đăng nhập, thêm sản phẩm, Checkout, nhập Tên/Họ/Mã bưu chính từ Data/checkout_cases.json.",
+    "Expected": "Ca hợp lệ tới Thank you for your order!; ca thiếu trường hiện đúng lỗi và ở lại checkout-step-one.",
+    "Precondition": "Tài khoản và sản phẩm đọc từ Data/test_data.json."
   }
 ]

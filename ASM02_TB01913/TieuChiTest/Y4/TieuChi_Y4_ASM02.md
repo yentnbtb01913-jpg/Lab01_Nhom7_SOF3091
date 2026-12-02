@@ -19,8 +19,8 @@ Y4: OOP & Page Object Model (Bài 4)
 - [x] **Y4.2:** Các Page riêng: LoginPage, InventoryPage, CartPage, CheckoutPage – mọi locator là `private readonly By`.
 - [x] **Y4.3:** Thư mục Tests/ không còn `By.` hay `FindElement` (đã tìm toàn bộ); test chỉ gọi hành vi Page và giữ Assert.
 - [x] **Y4.4:** Method chaining: LoginPage.DangNhap → InventoryPage.ThemVaoGio → MoGioHang → CartPage.BamCheckout → CheckoutPage.HoanTat.
-- [ ] **Y4.5:** Chạy lại toàn bộ test sau refactor vẫn xanh (chờ chạy).
-- [ ] **Y4.6:** Nâng cao – đổi locator ô Username chỉ sửa 1 dòng trong LoginPage.cs, `git diff --stat` = 1 file, chạy lại vẫn xanh (chờ làm).
+- [x] **Y4.5:** Chạy lại toàn bộ test sau refactor: 7/7 Passed (TestReport6, 03/12/2026 00:23).
+- [x] **Y4.6:** Nâng cao – đổi locator ô Username `By.Id("user-name")` → `By.CssSelector("[data-test='username']")`: `git diff --stat` = 1 file changed, 1 insertion(+), 1 deletion(-); chạy lại 7/7 Passed (03/12/2026 00:35). Commit 1d441c6, PR #23.
 
 ## Vì sao đổi giao diện chỉ sửa một chỗ
 

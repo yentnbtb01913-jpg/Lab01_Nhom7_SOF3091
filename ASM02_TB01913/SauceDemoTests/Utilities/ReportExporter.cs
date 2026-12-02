@@ -44,7 +44,7 @@ public static class ReportExporter
                 rule?.Part ?? "ChuaPhanLoai",
                 rule?.Steps ?? "Chạy ca NUnit: " + r.TestName,
                 rule?.Expected ?? "Xem Assert trong ca test NUnit tương ứng",
-                rule?.Precondition ?? "Chrome mới cho mỗi ca (Core/BaseTest)");
+                rule?.Precondition ?? "Cấu hình đọc từ Config/appsettings.json");
         }).ToList();
 
         // Một lần Run = một bộ file MỚI, không ghi đè lượt trước: TestReport, TestReport1, TestReport2...
@@ -250,7 +250,8 @@ public static class ReportExporter
         int passed = cases.Count(c => c.Run.Outcome == "Passed");
         int failed = cases.Count(c => c.Run.Outcome == "Failed");
         double tong = cases.Sum(c => c.Run.DurationSeconds);
-        const string browser = "Chrome";
+        string browser;
+        try { browser = SauceDemoTests.Config.ConfigReader.Load().Browser; } catch { browser = "?"; }
         var sb = new StringBuilder();
         sb.AppendLine("<!doctype html><html lang=\"vi\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">");
         sb.AppendLine("<title>Test Report - " + E(lab) + "</title><style>body{font-family:system-ui,Segoe UI,Arial,sans-serif;color:#18283e;background:#f8fafc;max-width:1200px;margin:28px auto;padding:0 18px}h1{font-size:30px;margin-bottom:4px}p{color:#64748b;margin:4px 0}.summary{display:flex;flex-wrap:wrap;gap:16px;margin:22px 0}.tile{background:#fff;padding:16px 26px;border:1px solid #e2e8f0;border-radius:12px;min-width:120px}.tile strong{font-size:25px;display:block}.ok{color:#21763b}.fail{color:#b02929}.group{margin:22px 0 8px;padding:12px;background:#e5eaf0;border-radius:6px}table{border-collapse:collapse;width:100%;background:#fff;margin-bottom:18px}th,td{border-bottom:1px solid #e2e8f0;padding:11px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#f0f3f6}tr.passed{background:#eef8e8}tr.failed{background:#ffe9e7}.trace{font-family:Consolas,monospace;white-space:pre-wrap;font-size:12px;max-width:520px}</style></head><body>");

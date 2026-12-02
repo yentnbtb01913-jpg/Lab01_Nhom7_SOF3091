@@ -1,4 +1,5 @@
 using OpenQA.Selenium;
+using SauceDemoTests.Config;
 using SauceDemoTests.Core;
 
 namespace SauceDemoTests.Pages;
@@ -13,10 +14,13 @@ public abstract class BasePage
     protected readonly IWebDriver driver;
     protected readonly ChoTuongMinh cho;
 
-    protected BasePage(IWebDriver driver, int soGiayCho = 10)
+    /// <summary>Thời gian chờ mặc định lấy từ Config/appsettings.json (TimeoutSeconds) – Y5.</summary>
+    protected static int SoGiayChoMacDinh => ConfigReader.Load().TimeoutSeconds;
+
+    protected BasePage(IWebDriver driver)
     {
         this.driver = driver;
-        cho = new ChoTuongMinh(driver, soGiayCho);
+        cho = new ChoTuongMinh(driver, SoGiayChoMacDinh);
     }
 
     protected IWebElement Tim(By locator)            => cho.HienThi(locator);

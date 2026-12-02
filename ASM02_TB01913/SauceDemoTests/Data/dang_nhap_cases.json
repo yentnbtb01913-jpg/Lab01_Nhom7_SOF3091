@@ -1,0 +1,66 @@
+[
+    {
+        "TenCa": "01_Thuong_TaiKhoanChuan",
+        "Loai": "Thường",
+        "Username": "standard_user",
+        "Password": "secret_sauce",
+        "ThanhCong": true,
+        "ThongBaoLoi": ""
+    },
+
+    {
+        "TenCa": "02_Thuong_TaiKhoanProblemUser",
+        "Loai": "Thường",
+        "Username": "problem_user",
+        "Password": "secret_sauce",
+        "ThanhCong": true,
+        "ThongBaoLoi": ""
+    },
+
+    {
+        "TenCa": "03_Bien_TrongUsername",
+        "Loai": "Biên",
+        "Username": "",
+        "Password": "secret_sauce",
+        "ThanhCong": false,
+        "ThongBaoLoi": "Epic sadface: Username is required"
+    },
+    
+
+    {
+        "TenCa": "04_Bien_TrongPassword",
+        "Loai": "Biên",
+        "Username": "standard_user",
+        "Password": "",
+        "ThanhCong": false,
+        "ThongBaoLoi": "Epic sadface: Password is required"
+    },
+
+    {
+        "TenCa": "05_Bien_UsernameVietHoa",
+        "Loai": "Biên",
+        "Username": "STANDARD_USER",
+        "Password": "secret_sauce",
+        "ThanhCong": false,
+        "ThongBaoLoi": "Epic sadface: Username and password do not match any user in this service"
+    },
+
+    {
+        "TenCa": "06_Loi_TaiKhoanBiKhoa",
+        "Loai": "Lỗi",
+        "Username": "locked_out_user",
+        "Password": "secret_sauce",
+        "ThanhCong": false,
+        "ThongBaoLoi": "Epic sadface: Sorry, this user has been locked out."
+    },
+
+    {
+        "TenCa": "07_Loi_SaiMatKhau",
+        "Loai": "Lỗi",
+        "Username": "standard_user",
+        "Password": "sai_mat_khau",
+        "ThanhCong": false,
+        "ThongBaoLoi": "Epic sadface: Username and password do not match any user in this service"
+    }
+
+]

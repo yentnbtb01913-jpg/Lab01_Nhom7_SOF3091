@@ -14,9 +14,9 @@ public class InventoryPage : BasePage
     public InventoryPage(IWebDriver driver) : base(driver) { }
 
     /// <summary>Chờ trang sản phẩm tải xong. Tài khoản chậm thì truyền số giây chờ lớn hơn.</summary>
-    public InventoryPage ChoHienThi(int soGiay = 10)
+    public InventoryPage ChoHienThi(int? soGiay = null)
     {
-        var choRieng = new ChoTuongMinh(driver, soGiay);
+        var choRieng = new ChoTuongMinh(driver, soGiay ?? SoGiayChoMacDinh);
         choRieng.UrlChua("inventory.html");
         choRieng.HienThi(tieuDe);
         return this;

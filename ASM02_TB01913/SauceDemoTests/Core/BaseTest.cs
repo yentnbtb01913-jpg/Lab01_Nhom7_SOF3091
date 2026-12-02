@@ -1,24 +1,23 @@
 using System.Diagnostics;
 using NUnit.Framework.Interfaces;
 using OpenQA.Selenium;
-using OpenQA.Selenium.Chrome;
+using SauceDemoTests.Config;
 using SauceDemoTests.Utilities;
 
 namespace SauceDemoTests.Core;
 
 /// <summary>
-/// Vòng đời của MỌI ca test: [SetUp] tạo Chrome → mở SauceDemo;
-/// [TearDown] chụp ảnh → ghi log OK/RỚT → đóng Chrome (kể cả khi Assert rớt).
+/// Vòng đời của MỌI ca test: [SetUp] đọc cấu hình → tạo trình duyệt (DriverFactory) → mở BaseUrl;
+/// [TearDown] chụp ảnh → ghi log OK/RỚT → đóng trình duyệt (kể cả khi Assert rớt).
 /// File test chỉ kế thừa, KHÔNG tự tạo driver, KHÔNG có [SetUp]/[TearDown].
 /// Y4: test chỉ làm việc qua Page Object (thư mục Pages/), không chạm locator.
-/// (Y3: chờ tường minh ChoTuongMinh, nay nằm trong BasePage. Y5 sẽ chuyển URL, trình duyệt, kích thước cửa sổ sang Config/appsettings.json.)
+/// Y5: URL, trình duyệt, timeout, headless, kích thước cửa sổ đọc từ Config/appsettings.json.
 /// </summary>
 public abstract class BaseTest
 {
-    protected const string Url = "https://www.saucedemo.com/";
-
     // Field instance (không static): mỗi ca có driver riêng.
     protected IWebDriver driver = null!;
+    protected TestConfig config = null!;
     private Stopwatch dongHo = new();
 
     [SetUp]
@@ -30,10 +29,10 @@ public abstract class BaseTest
         try
         {
             Log.Info($"BẮT ĐẦU: {ten}");
-            var options = new ChromeOptions();
-            options.AddArgument("--window-size=1920,1080");
-            driver = new ChromeDriver(options);
-            driver.Navigate().GoToUrl(Url);
+            config = ConfigReader.Load();
+            driver = DriverFactory.Create(config);
+            driver.Navigate().GoToUrl(config.BaseUrl);
+            TestContext.Out.WriteLine($"Browser={config.Browser}; Headless={config.Headless}; URL={config.BaseUrl}");
         }
         catch (Exception ex)
         {
