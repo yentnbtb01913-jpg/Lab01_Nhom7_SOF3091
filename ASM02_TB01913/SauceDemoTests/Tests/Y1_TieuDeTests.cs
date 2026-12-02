@@ -1,10 +1,11 @@
 using SauceDemoTests.Core;
+using SauceDemoTests.Pages;
 
 namespace SauceDemoTests.Tests;
 
 /// <summary>
 /// Y1 – Test đầu tiên: mở SauceDemo và kiểm tra tiêu đề trang.
-/// Mở/đóng Chrome, chụp ảnh, ghi log do BaseTest lo.
+/// Mở/đóng Chrome, chụp ảnh, ghi log do BaseTest lo; đọc tiêu đề qua Page Object.
 /// </summary>
 [TestFixture]
 public class Y1_TieuDeTests : BaseTest
@@ -14,7 +15,7 @@ public class Y1_TieuDeTests : BaseTest
     [Test]
     public void MoSauceDemo_TieuDeLaSwagLabs()
     {
-        string tieuDe = driver.Title;
+        string tieuDe = new LoginPage(driver).TieuDeTab;
         TestContext.Out.WriteLine("Tiêu đề trang: " + tieuDe);
 
         Assert.That(tieuDe, Is.EqualTo(TieuDeMongDoi),

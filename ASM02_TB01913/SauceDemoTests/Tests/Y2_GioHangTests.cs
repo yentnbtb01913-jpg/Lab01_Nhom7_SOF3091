@@ -1,38 +1,25 @@
-using OpenQA.Selenium;
 using SauceDemoTests.Core;
+using SauceDemoTests.Pages;
 
 namespace SauceDemoTests.Tests;
 
 /// <summary>
-/// Y2 nâng cao – Luồng thứ hai: đăng nhập, thêm Sauce Labs Backpack vào giỏ, mở giỏ hàng,
-/// kiểm tra số trên biểu tượng giỏ và tên sản phẩm trong giỏ.
-/// Y3: mọi thao tác đi qua ChoTuongMinh (chờ tường minh).
+/// Y2 nâng cao – Luồng thứ hai: đăng nhập, thêm Sauce Labs Backpack vào giỏ, mở giỏ hàng.
+/// Y4: viết theo chuỗi Page Object (LoginPage → InventoryPage → CartPage).
 /// </summary>
 [TestFixture]
 public class Y2_GioHangTests : BaseTest
 {
-    private static readonly By OTaiKhoan   = By.Id("user-name");
-    private static readonly By OMatKhau    = By.Id("password");
-    private static readonly By NutDangNhap = By.Id("login-button");
-    private static readonly By NutThemBalo = By.Id("add-to-cart-sauce-labs-backpack");
-    private static readonly By SoTrenGio   = By.CssSelector("[data-test='shopping-cart-badge']");
-    private static readonly By LienKetGio  = By.CssSelector("[data-test='shopping-cart-link']");
-    private static readonly By TenTrongGio = By.CssSelector("[data-test='inventory-item-name']");
-
     [Test]
     public void ThemBalo_MoGioHang_CoDungSanPham()
     {
-        cho.Nhap(OTaiKhoan, "standard_user");
-        cho.Nhap(OMatKhau, "secret_sauce");
-        cho.Click(NutDangNhap);
-        cho.UrlChua("inventory.html");
+        var trangSanPham = new LoginPage(driver)
+            .DangNhap("standard_user", "secret_sauce")
+            .ChoHienThi()
+            .ThemVaoGio("sauce-labs-backpack");
 
-        cho.Click(NutThemBalo);
-        string soLuong = cho.Chu(SoTrenGio);
-
-        cho.Click(LienKetGio);
-        cho.UrlChua("cart.html");
-        string tenSanPham = cho.Chu(TenTrongGio);
+        string soLuong = trangSanPham.LaySoTrenGio();
+        string tenSanPham = trangSanPham.MoGioHang().LayTenSanPhamDauTien();
         TestContext.Out.WriteLine($"Số trên giỏ: {soLuong} | Sản phẩm trong giỏ: {tenSanPham}");
 
         Assert.Multiple(() =>
