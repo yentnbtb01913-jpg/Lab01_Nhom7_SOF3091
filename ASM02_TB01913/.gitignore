@@ -1,3 +1,6 @@
-# Kết quả chạy test cục bộ (khi dùng --results-directory) – không đưa lên repo.
-TestResults/
+# .gitignore ở gốc repo đang bỏ qua *.log -> mở lại riêng nhật ký chạy test (minh chứng logging Y6).
+!TestReport/*.log
+
+# Kết quả .trx khi chạy lệnh có --results-directory ./ketqua (trên CI được tải lên dạng artifact).
 ketqua/
+TestResults/

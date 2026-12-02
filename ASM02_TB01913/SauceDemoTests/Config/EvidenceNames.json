@@ -1,0 +1,26 @@
+[
+  {
+    "Match": "Y1_TieuDeTests.",
+    "FileName": "Y1_ASM02_TieuDe",
+    "Part": "Y1",
+    "Steps": "Mở https://www.saucedemo.com/, đọc tiêu đề trang (driver.Title).",
+    "Expected": "Tiêu đề trang là Swag Labs.",
+    "Precondition": "Chrome mới, cửa sổ 1920x1080."
+  },
+  {
+    "Match": "Y2_DangNhapTests.",
+    "FileName": "Y2_ASM02_DangNhap",
+    "Part": "Y2",
+    "Steps": "Nhập Username, Password, bấm Login.",
+    "Expected": "standard_user vào trang Products (inventory.html); locked_out_user hiện đúng thông báo bị khóa và không vào được trang sản phẩm.",
+    "Precondition": "Mật khẩu secret_sauce."
+  },
+  {
+    "Match": "Y2_GioHangTests.",
+    "FileName": "Y2_ASM02_GioHang",
+    "Part": "Y2",
+    "Steps": "Đăng nhập standard_user, thêm Sauce Labs Backpack, mở giỏ hàng.",
+    "Expected": "Biểu tượng giỏ hiện 1; trong giỏ có đúng Sauce Labs Backpack.",
+    "Precondition": "Giỏ hàng trống khi bắt đầu (Chrome mới)."
+  }
+]
