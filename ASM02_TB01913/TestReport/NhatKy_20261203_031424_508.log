@@ -1,0 +1,9 @@
+[INFO] Bắt đầu lượt chạy: 2026-12-03T03:14:24.5085317+07:00
+[2026-12-03 03:14:24.521 +07:00] [INFO] BẮT ĐẦU: AI_Goc_KhongGoiSapXep_VanPassed
+[2026-12-03 03:14:30.157 +07:00] [INFO] OK (Passed): AI_Goc_KhongGoiSapXep_VanPassed — 5.6s
+[2026-12-03 03:14:30.165 +07:00] [INFO] BẮT ĐẦU: AI_Goc_TrangKhongCoSanPham_VanPassed
+[2026-12-03 03:14:32.304 +07:00] [INFO] OK (Passed): AI_Goc_TrangKhongCoSanPham_VanPassed — 2.1s
+[2026-12-03 03:14:32.308 +07:00] [INFO] BẮT ĐẦU: BanDaSua_TrangKhongCoSanPham_PhaiRot
+[2026-12-03 03:14:45.250 +07:00] [ERROR] RỚT: BanDaSua_TrangKhongCoSanPham_PhaiRot: OpenQA.Selenium.WebDriverTimeoutException : Timed out after 10 seconds
+  ----> OpenQA.Selenium.NoSuchElementException : no such element: Unable to locate element: {"method":"css selector","selector":"[data-test='inventory-item-name']"}
+  (Session info: chrome=158.0.8127.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception

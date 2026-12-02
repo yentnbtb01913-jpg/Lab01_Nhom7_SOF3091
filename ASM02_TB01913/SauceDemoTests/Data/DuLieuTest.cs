@@ -28,6 +28,9 @@ public static class DuLieuTest
     /// <summary>Nguồn cho [TestCaseSource] đăng nhập (Data/dang_nhap_cases.json).</summary>
     public static List<CaDangNhap> CaDangNhap => Doc<List<CaDangNhap>>("dang_nhap_cases.json");
 
+    /// <summary>Nguồn cho [TestCaseSource] sắp xếp – Y7 (Data/sort_cases.json).</summary>
+    public static List<CaSapXep> CaSapXep => Doc<List<CaSapXep>>("sort_cases.json");
+
     /// <summary>Nguồn cho [TestCaseSource] thanh toán (Data/checkout_cases.json).</summary>
     public static List<CaThanhToan> CaThanhToan => Doc<List<CaThanhToan>>("checkout_cases.json");
 }
@@ -64,6 +67,14 @@ public sealed class TrangTaiDong
     public string KetQua { get; set; } = "";
 }
 
+public sealed class DuLieuSapXep
+{
+    public int          SoSanPham  { get; set; }
+    public string       MacDinh    { get; set; } = "";
+    public List<string> CacLuaChon { get; set; } = new();
+    public List<string> TenTheoAZ  { get; set; } = new();
+}
+
 public sealed class DuLieuChung
 {
     public string          TieuDeTab          { get; set; } = "";
@@ -76,6 +87,7 @@ public sealed class DuLieuChung
     public KhachHang       KhachHang          { get; set; } = new();
     public ThongBaoMongDoi ThongBao           { get; set; } = new();
     public TrangTaiDong    TrangTaiDong       { get; set; } = new();
+    public DuLieuSapXep    SapXep             { get; set; } = new();
 }
 
 /// <summary>Một dòng của dang_nhap_cases.json. Loai = Thường / Biên / Lỗi.</summary>
@@ -100,5 +112,20 @@ public sealed class CaThanhToan
     public string MaBuuChinh  { get; set; } = "";
     public bool   ThanhCong   { get; set; }
     public string ThongBaoLoi { get; set; } = "";
+    public override string ToString() => TenCa;
+}
+
+/// <summary>Một dòng của sort_cases.json – Y7. GiaTri = value của ô chọn; ChonTruoc = kiểu chọn trước để trang ĐỔI thứ tự thật.</summary>
+public sealed class CaSapXep
+{
+    public string TenCa     { get; set; } = "";
+    public string Loai      { get; set; } = "";
+    public string GiaTri    { get; set; } = "";
+    public string Nhan      { get; set; } = "";
+    public string ChonTruoc { get; set; } = "";
+    public string TieuChi   { get; set; } = "";   // "Ten" hoặc "Gia"
+    public bool   TangDan   { get; set; }
+    public string DauTien   { get; set; } = "";
+    public string CuoiCung  { get; set; } = "";
     public override string ToString() => TenCa;
 }
